@@ -1,0 +1,38 @@
+name: Publicar RafaelHache.com en Cloudflare Pages
+
+on:
+  push:
+    branches: [claude/determined-turing-ijezeh, claude/hallmark-install-k82SX]
+    paths: ['rafaelhache/**', '.github/workflows/rafaelhache-pages.yml']
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      deployments: write
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    defaults:
+      run:
+        working-directory: rafaelhache
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: rafaelhache/package-lock.json
+      - run: npm ci
+      - run: npm run build
+      - name: Falta el token de Cloudflare
+        if: ${{ env.CLOUDFLARE_API_TOKEN == '' || env.CLOUDFLARE_ACCOUNT_ID == '' }}
+        run: |
+          echo "::error::Agrega los secretos CLOUDFLARE_API_TOKEN y CLOUDFLARE_ACCOUNT_ID en Settings > Secrets and variables > Actions."
+          exit 1
+      - name: Crear el proyecto (solo la primera vez)
+        run: npx wrangler@4 pages project create rafaelhache --production-branch=main || echo "El proyecto ya existe"
+      - name: Publicar
+        run: npx wrangler@4 pages deploy dist --project-name=rafaelhache --branch=main --commit-dirty=true
