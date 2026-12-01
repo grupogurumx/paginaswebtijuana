@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Rafael Hache · Estratega de marketing digital y diseño web</title>
+  <meta name="description" content="Rafael Hache: estratega de marketing digital y diseñador web en Tijuana. Más de 15 años, más de 1,500 sitios web y más de 2,000 clientes en México y Estados Unidos." />
+  <meta name="theme-color" content="#0b0909" />
+  <meta property="og:title" content="Rafael Hache · Marketing digital y diseño web" />
+  <meta property="og:description" content="Sitios web y campañas que traen clientes a PyMEs de México y Estados Unidos." />
+  <meta property="og:image" content="/img/rafael-hero.webp" />
+  <link rel="canonical" href="https://rafaelhache.com/" />
+  <link rel="icon" href="/simbolo.svg" type="image/svg+xml" />
+  <link rel="preload" as="image" href="/img/rafael-hero.webp" />
+  <script>
+    // El armado por los agentes. Cambia a true para que el sitio abra ya armado, sin cursores ni barra.
+    var SEM_AGENTES = false
+    ;(function () {
+      var q = new URLSearchParams(location.search)
+      var reduz = matchMedia('(prefers-reduced-motion: reduce)').matches
+      var d = document.documentElement
+      if (SEM_AGENTES || reduz) d.classList.add('sem-agentes')
+      if (q.has('pronto') || SEM_AGENTES || reduz) d.classList.add('pronto')
+      else d.classList.add('armando')
+      if (q.has('reel')) {
+        d.classList.add('reel')
+        var v = parseFloat(q.get('reel'))
+        if (v > 0 && v <= 1) d.style.setProperty('--reel', v)
+      }
+    })()
+  </script>
+</head>
+<body>
+  <a class="saltar" href="#proyectos">Saltar al contenido</a>
+  <!-- @secao nav -->
+  <main id="topo">
+    <!-- @secao hero -->
+    <!-- @secao proyectos -->
+    <!-- @secao bastidor -->
+    <!-- @secao sobre -->
+    <!-- @secao trayectoria -->
+    <!-- @secao contacto -->
+  </main>
+  <!-- @secao pie -->
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

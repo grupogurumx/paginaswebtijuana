@@ -1,0 +1,42 @@
+<section class="secao contacto" id="contacto" data-sec="contacto" aria-labelledby="cont-titulo">
+  <div class="contacto__grade">
+    <div class="contacto__esq">
+      <p class="rotulo" data-b="txt"><span class="vermelho">04</span> / Tu próximo proyecto</p>
+      <h2 class="titulo-g" id="cont-titulo"><span class="linha-bloco" data-b="txt" data-ajuste="-80,0">Cuéntame qué</span><br /><span class="linha-bloco" data-b="txt">quieres vender.</span></h2>
+      <p class="contacto__texto" data-b="txt">Escríbeme con lo que necesitas: un sitio nuevo, más clientes desde Google o campañas en redes. Revisamos tu caso y te digo por dónde empezar.</p>
+      <button type="button" class="conversa" data-abre-form data-b="bloco">
+        <span>Cuéntame de tu proyecto</span>
+        <span class="anel anel--g"><svg aria-hidden="true"><use href="#i-seta" /></svg></span>
+      </button>
+
+      <ul class="canais" data-lista>
+        <li data-b="bloco"><a href="mailto:info@rafaelhache.com"><span class="anel"><svg aria-hidden="true"><use href="#i-mail" /></svg></span><span><small>Correo</small>info@rafaelhache.com</span></a></li>
+        <li data-b="bloco"><a href="https://wa.me/526644097979" target="_blank" rel="noopener"><span class="anel"><svg aria-hidden="true"><use href="#i-wa" /></svg></span><span><small>WhatsApp</small>664 409 7979</span></a></li>
+        <li data-b="bloco"><a href="tel:+526644097979"><span class="anel"><svg aria-hidden="true"><use href="#i-cal" /></svg></span><span><small>Agenda una llamada</small>+52 664 409 7979</span></a></li>
+        <li data-b="bloco"><a href="https://www.facebook.com/RafaelHache" target="_blank" rel="noopener"><span class="anel"><svg aria-hidden="true"><use href="#i-fb" /></svg></span><span><small>Facebook</small>/RafaelHache</span></a></li>
+        <li data-b="bloco"><a href="https://grupoguru.com" target="_blank" rel="noopener"><span class="anel"><svg aria-hidden="true"><use href="#i-web" /></svg></span><span><small>Agencias</small>GrupoGuru.com · gurumarketing.us</span></a></li>
+        <li data-b="bloco"><a href="https://maps.google.com/?q=Blvrd+Gral+Rodolfo+S%C3%A1nchez+Taboada+10488+Zona+Urbana+Rio+Tijuana" target="_blank" rel="noopener"><span class="anel"><svg aria-hidden="true"><use href="#i-pin" /></svg></span><span><small>Oficina</small>Blvd. Gral. Rodolfo Sánchez Taboada 10488, pisos 8 y 9, Zona Urbana Río, 22010 Tijuana, B.C.</span></a></li>
+      </ul>
+    </div>
+
+    <div class="contacto__dir">
+      <div class="replay" data-b="bloco">
+        <div class="replay__topo"><svg class="replay__sim" viewBox="0 0 64 64" aria-hidden="true"><use href="#simbolo" /></svg><span>Rafael Hache · Replay</span></div>
+        <p class="replay__tit">Armada<br />en vivo<i class="ponto">.</i></p>
+        <p class="cinza">Esta página la armaron agentes frente a ti. ¿Otra vez?</p>
+        <button type="button" class="replay__play" data-rearmar aria-label="Armar la página de nuevo"><svg aria-hidden="true"><use href="#i-play" /></svg></button>
+      </div>
+    </div>
+  </div>
+
+  <dialog class="form" id="form-contacto" aria-labelledby="form-tit">
+    <form method="dialog" class="form__in">
+      <div class="form__cab"><h3 id="form-tit">Cuéntame de tu proyecto</h3><button type="button" class="form__x" data-fecha aria-label="Cerrar">×</button></div>
+      <label>Tu nombre<input name="nome" required autocomplete="name" /></label>
+      <label>Tu correo<input name="email" type="email" required autocomplete="email" /></label>
+      <label>¿Qué quieres lograr?<textarea name="msg" rows="4" required placeholder="Ej.: quiero un sitio nuevo y más clientes desde Google"></textarea></label>
+      <button class="botao" type="submit">Armar el correo <span class="seta" aria-hidden="true">↗</span></button>
+      <p class="cinza form__nota">Se abre tu programa de correo con el mensaje listo para info@rafaelhache.com.</p>
+    </form>
+  </dialog>
+</section>

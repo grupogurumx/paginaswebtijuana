@@ -1,0 +1,74 @@
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: var(--nav-h); background: var(--pagina); }
+html.reel { scrollbar-width: none; }
+html.reel::-webkit-scrollbar { display: none; }
+body {
+  margin: 0; background: var(--pagina); color: var(--texto);
+  font-family: var(--f-texto); font-size: 16px; line-height: 1.55;
+  -webkit-font-smoothing: antialiased; overflow-x: clip;
+}
+/* grano fijo */
+body::before {
+  content: ''; position: fixed; inset: 0; z-index: 90; pointer-events: none; opacity: .07; mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+img, svg { display: block; max-width: 100%; }
+a { color: inherit; text-decoration: none; }
+button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; padding: 0; }
+ul, ol { list-style: none; margin: 0; padding: 0; }
+h1, h2, h3, p, figure, dl, dd, blockquote { margin: 0; }
+:focus-visible { outline: none; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.saltar { position: absolute; left: 12px; top: -60px; z-index: 200; background: var(--vermelho); color: #fff; padding: 10px 14px; border-radius: 8px; }
+.saltar:focus { top: 12px; }
+
+.vermelho { color: var(--vermelho-txt); }
+.cinza { color: var(--cinza-2); }
+.ponto { font-style: normal; color: var(--vermelho); }
+.manuscrita { font-family: var(--f-mao); font-weight: 600; }
+.num { font-family: var(--f-display); font-weight: 400; color: var(--vermelho-txt); letter-spacing: .01em; }
+.seta { display: inline-block; transition: transform .25s var(--ease); }
+
+.rotulo { font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--cinza); }
+.titulo-g {
+  font-weight: 800; letter-spacing: -.06em; line-height: .95;
+  font-size: clamp(40px, 6.2vw, 92px); color: var(--texto);
+}
+.titulo-m { font-weight: 800; letter-spacing: -.05em; line-height: 1; font-size: clamp(30px, 3.4vw, 48px); }
+.mini { font-size: 12px; letter-spacing: .16em; text-transform: uppercase; color: var(--cinza); font-weight: 700; margin-bottom: 22px; }
+
+.secao { padding: clamp(80px, 11vw, 150px) var(--m) 0; position: relative; }
+.cab { display: grid; grid-template-columns: 1fr auto; align-items: end; gap: 18px 40px; margin-bottom: clamp(32px, 4vw, 56px); }
+.cab .rotulo { grid-column: 1 / -1; }
+.cab--2 { grid-template-columns: 1.1fr .9fr; align-items: end; }
+.cab--2 .rotulo { margin-bottom: 18px; }
+.cab__lado { align-self: end; font-size: 14px; }
+
+/* botones */
+.botao {
+  display: inline-flex; align-items: center; gap: 10px; min-height: 52px; padding: 0 26px;
+  background: var(--vermelho); color: #fff; border-radius: 999px; font-weight: 700; font-size: 15px;
+  transition: background .2s, transform .15s;
+}
+.botao:hover { background: var(--vermelho-claro); }
+.botao:hover .seta { transform: translateY(3px); }
+.link-seta { font-weight: 700; font-size: 14px; display: inline-flex; gap: 8px; align-items: center; min-height: 44px; }
+.link-seta:hover .seta { transform: translateX(4px); }
+.anel {
+  display: inline-grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; flex: none;
+  border: 1.5px solid var(--vermelho); color: var(--vermelho-txt); transition: background .2s, color .2s;
+}
+.anel svg { width: 20px; height: 20px; }
+a:hover .anel, button:hover .anel { background: var(--vermelho); color: #fff; }
+a:active, button:active { transform: scale(.97); }
+
+/* selección del editor en hover y foco */
+.sel-hover {
+  position: fixed; z-index: 120; pointer-events: none; border: 1.5px solid var(--sel); border-radius: 4px;
+  opacity: 0; transition: opacity .12s;
+}
+.sel-hover.on { opacity: 1; }
+.sel-hover i { position: absolute; width: 7px; height: 7px; background: #fff; border: 1.5px solid var(--sel); }
+.sel-hover i:nth-child(1) { left: -4px; top: -4px; } .sel-hover i:nth-child(2) { right: -4px; top: -4px; }
+.sel-hover i:nth-child(3) { left: -4px; bottom: -4px; } .sel-hover i:nth-child(4) { right: -4px; bottom: -4px; }
+html.rolando a, html.rolando button { pointer-events: none; }

@@ -1,0 +1,40 @@
+:root {
+  /* superficie */
+  --pagina: #0b0909;
+  --pagina-2: #120e0e;
+  --cartao: #161112;
+
+  /* rojo */
+  --vermelho: #e8261c;        /* rojo puro en bloque: botón, punto, play, manija */
+  --vermelho-txt: #ff4a3d;    /* números y palabras en rojo */
+  --vermelho-claro: #ff3b30;
+  --grad-portafolio: linear-gradient(180deg, #c9241b 0%, #4d0e0b 100%);
+  --grad-cartao: linear-gradient(160deg, #8e1a14 0%, #4e0e0b 100%);
+
+  /* texto */
+  --reel: 1;
+  --texto: color-mix(in srgb, #f3eeec calc(var(--reel) * 100%), #9c9594);
+  --cinza: #b3abaa;
+  --cinza-2: #807877;
+  --linha: rgba(255, 255, 255, .09);
+  --linha-2: rgba(255, 255, 255, .16);
+  --verde: #3ddc84;
+
+  /* herramienta de los agentes */
+  --sel: #3ea2ff;
+  --sel-rot: #1b8cf2;
+  --guia: #ff3e9a;
+  --esboco: #262021;
+
+  /* tipografía */
+  --f-display: 'Anton', 'Impact', sans-serif;
+  --f-mao: 'Caveat Variable', 'Caveat', cursive;
+  --f-texto: 'Manrope Variable', 'Manrope', system-ui, sans-serif;
+
+  /* medidas */
+  --m: clamp(16px, 3.3vw, 48px);
+  --nav-h: 68px;
+  --raio: 14px;
+  --raio-g: 22px;
+  --ease: cubic-bezier(.2, .7, .1, 1);
+}

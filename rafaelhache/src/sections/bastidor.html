@@ -1,0 +1,52 @@
+<section class="secao bastidor" id="bastidor" data-sec="bastidor" aria-labelledby="bast-titulo">
+  <div class="bastidor__cab">
+    <div>
+      <p class="rotulo" data-b="txt">Detrás de cámaras</p>
+      <h2 class="titulo-g" id="bast-titulo" data-b="txt">Del boceto.<br /><span class="vermelho">Al aire.</span></h2>
+    </div>
+    <p class="bastidor__texto" data-b="txt">Antes del diseño hay un plano: qué tiene que encontrar el cliente, en qué orden y dónde da clic para llamarte. Arrastra la manija y compara el boceto con el sitio publicado.</p>
+    <dl class="ficha" data-b="bloco">
+      <div><dt>Cliente</dt><dd>REMAX Procapital</dd></div>
+      <div><dt>Proyecto</dt><dd>Sitio web inmobiliario</dd></div>
+      <div><dt>Mercado</dt><dd>Tijuana, B.C.</dd></div>
+    </dl>
+  </div>
+
+  <div class="comparador" data-b="bloco" data-ajuste="0,80" style="--pos:50%">
+    <div class="comparador__final"><img src="/img/proyecto-remax.jpg" width="1400" height="720" alt="Sitio publicado de REMAX Procapital" loading="lazy" /></div>
+    <div class="comparador__boceto" aria-hidden="true">
+      <svg viewBox="0 0 1400 720" preserveAspectRatio="xMidYMid slice">
+        <rect width="1400" height="720" fill="#151112"/>
+        <g fill="none" stroke="#6d6463" stroke-width="2.5" stroke-dasharray="10 8">
+          <rect x="370" y="14" width="64" height="34" rx="4"/>
+          <rect x="24" y="66" width="1352" height="566" rx="6"/>
+          <ellipse cx="420" cy="295" rx="125" ry="150"/>
+          <rect x="604" y="318" width="420" height="34" rx="4"/>
+        </g>
+        <g fill="#2a2324">
+          <rect x="458" y="24" width="60" height="12" rx="3"/><rect x="534" y="24" width="90" height="12" rx="3"/><rect x="640" y="24" width="80" height="12" rx="3"/><rect x="736" y="24" width="60" height="12" rx="3"/><rect x="812" y="24" width="50" height="12" rx="3"/><rect x="878" y="24" width="70" height="12" rx="3"/>
+          <rect x="604" y="248" width="420" height="58" rx="6"/>
+          <rect x="350" y="465" width="250" height="34" rx="4"/><rect x="612" y="465" width="250" height="34" rx="4"/><rect x="874" y="465" width="250" height="34" rx="4"/>
+          <rect x="350" y="511" width="250" height="34" rx="4"/><rect x="612" y="511" width="250" height="34" rx="4"/><rect x="874" y="511" width="250" height="34" rx="4"/>
+          <rect x="560" y="660" width="280" height="22" rx="4"/>
+        </g>
+        <rect x="1136" y="465" width="90" height="80" rx="4" fill="#e8261c" fill-opacity=".55"/>
+        <path d="M555 230 520 400" stroke="#e8261c" stroke-opacity=".55" stroke-width="16"/>
+        <g font-family="Manrope Variable, sans-serif" font-size="15" font-weight="700" fill="#807877" letter-spacing="1.5">
+          <text x="440" y="300" text-anchor="middle">LOGO / GLOBO</text>
+          <text x="604" y="236">TÍTULO: VENDE O RENTA</text>
+          <text x="350" y="455">BUSCADOR DE PROPIEDADES</text>
+          <text x="1140" y="455">BUSCAR</text>
+          <text x="1270" y="618" text-anchor="end">FOTO DE FONDO · CIELO + CERRO</text>
+          <text x="700" y="705" text-anchor="middle">NUESTRAS PROPIEDADES EN TIJUANA</text>
+        </g>
+      </svg>
+    </div>
+    <span class="comparador__rot comparador__rot--e">Boceto</span>
+    <span class="comparador__rot comparador__rot--d">Al aire</span>
+    <div class="comparador__linha"></div>
+    <button class="comparador__manija" type="button" role="slider" aria-label="Comparar boceto y sitio publicado" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 7-5 5 5 5M15 7l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+  </div>
+</section>
