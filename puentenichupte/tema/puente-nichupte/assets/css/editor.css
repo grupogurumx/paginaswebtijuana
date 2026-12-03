@@ -1,0 +1,8 @@
+@font-face{font-family:"Imbue";font-weight:100 900;src:url("../fonts/imbue-latin.woff2") format("woff2")}
+@font-face{font-family:"Archivo";font-weight:100 900;font-stretch:62% 125%;src:url("../fonts/archivo-latin.woff2") format("woff2")}
+body{font-family:Archivo,system-ui,sans-serif;font-size:18px;line-height:1.7;color:#142620;background:#f5f1e8}
+h1,h2{font-family:Imbue,Georgia,serif;font-weight:400;text-transform:uppercase;line-height:1;color:#142620}
+h3,h4{font-family:Archivo,sans-serif;color:#142620}
+a{color:#d4572e}
+.pn-box{background:#e7dcc6;border-radius:20px;padding:20px 24px}
+table th{background:#0f2a26;color:#f5f1e8}

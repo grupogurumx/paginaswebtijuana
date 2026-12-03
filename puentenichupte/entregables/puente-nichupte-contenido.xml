@@ -1,0 +1,2964 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- Contenido de puentenichupte.com — importar en Herramientas > Importar > WordPress -->
+<rss version="2.0"
+	xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:wp="http://wordpress.org/export/1.2/"
+>
+<channel>
+	<title>Puente Nichupté</title>
+	<link>https://puentenichupte.com</link>
+	<description>Horarios, rutas, reglas y noticias del puente de Cancún</description>
+	<pubDate>Thu, 03 Dec 2026 05:20:07 +0000</pubDate>
+	<language>es-MX</language>
+	<wp:wxr_version>1.2</wp:wxr_version>
+	<wp:base_site_url>https://puentenichupte.com</wp:base_site_url>
+	<wp:base_blog_url>https://puentenichupte.com</wp:base_blog_url>
+	<wp:author><wp:author_id>1</wp:author_id><wp:author_login><![CDATA[puentenichupte]]></wp:author_login><wp:author_email><![CDATA[contacto@puentenichupte.com]]></wp:author_email><wp:author_display_name><![CDATA[Redacción Puente Nichupté]]></wp:author_display_name><wp:author_first_name><![CDATA[Redacción]]></wp:author_first_name><wp:author_last_name><![CDATA[Puente Nichupté]]></wp:author_last_name></wp:author>
+	<wp:category><wp:term_id>1</wp:term_id><wp:category_nicename><![CDATA[guias]]></wp:category_nicename><wp:category_parent><![CDATA[]]></wp:category_parent><wp:cat_name><![CDATA[Guías]]></wp:cat_name><wp:category_description><![CDATA[Guías prácticas para usar el Puente Nichupté: horarios, carril reversible, reglas y ciclovía.]]></wp:category_description></wp:category>
+	<wp:category><wp:term_id>2</wp:term_id><wp:category_nicename><![CDATA[historia-de-la-obra]]></wp:category_nicename><wp:category_parent><![CDATA[]]></wp:category_parent><wp:cat_name><![CDATA[Historia de la obra]]></wp:cat_name><wp:category_description><![CDATA[Cómo se construyó el Puente Nichupté: tecnología, avances, costos y récords.]]></wp:category_description></wp:category>
+	<wp:category><wp:term_id>3</wp:term_id><wp:category_nicename><![CDATA[medio-ambiente]]></wp:category_nicename><wp:category_parent><![CDATA[]]></wp:category_parent><wp:cat_name><![CDATA[Medio ambiente]]></wp:cat_name><wp:category_description><![CDATA[Manglar, laguna y programas ambientales del Puente Nichupté.]]></wp:category_description></wp:category>
+	<wp:category><wp:term_id>4</wp:term_id><wp:category_nicename><![CDATA[movilidad-y-transporte]]></wp:category_nicename><wp:category_parent><![CDATA[]]></wp:category_parent><wp:cat_name><![CDATA[Movilidad y transporte]]></wp:cat_name><wp:category_description><![CDATA[Rutas de transporte público, tiempos de traslado y movilidad en Cancún con el Puente Nichupté.]]></wp:category_description></wp:category>
+	<wp:category><wp:term_id>5</wp:term_id><wp:category_nicename><![CDATA[noticias]]></wp:category_nicename><wp:category_parent><![CDATA[]]></wp:category_parent><wp:cat_name><![CDATA[Noticias]]></wp:cat_name><wp:category_description><![CDATA[Noticias del Puente Nichupté en Cancún: inauguración, apertura y novedades de la obra.]]></wp:category_description></wp:category>
+	<wp:category><wp:term_id>6</wp:term_id><wp:category_nicename><![CDATA[turismo]]></wp:category_nicename><wp:category_parent><![CDATA[]]></wp:category_parent><wp:cat_name><![CDATA[Turismo]]></wp:cat_name><wp:category_description><![CDATA[Qué hacer, fotografiar y visitar cerca del Puente Nichupté en Cancún.]]></wp:category_description></wp:category>
+	<wp:tag><wp:term_id>7</wp:term_id><wp:tag_slug><![CDATA[ana-paty-peralta]]></wp:tag_slug><wp:tag_name><![CDATA[Ana Paty Peralta]]></wp:tag_name></wp:tag>
+	<wp:tag><wp:term_id>8</wp:term_id><wp:tag_slug><![CDATA[bulevar-kukulcan]]></wp:tag_slug><wp:tag_name><![CDATA[Bulevar Kukulcán]]></wp:tag_name></wp:tag>
+	<wp:tag><wp:term_id>9</wp:term_id><wp:tag_slug><![CDATA[claudia-sheinbaum]]></wp:tag_slug><wp:tag_name><![CDATA[Claudia Sheinbaum]]></wp:tag_name></wp:tag>
+	<wp:tag><wp:term_id>10</wp:term_id><wp:tag_slug><![CDATA[ica]]></wp:tag_slug><wp:tag_name><![CDATA[ICA]]></wp:tag_name></wp:tag>
+	<wp:tag><wp:term_id>11</wp:term_id><wp:tag_slug><![CDATA[laguna-nichupte]]></wp:tag_slug><wp:tag_name><![CDATA[Laguna Nichupté]]></wp:tag_name></wp:tag>
+	<wp:tag><wp:term_id>12</wp:term_id><wp:tag_slug><![CDATA[mobi]]></wp:tag_slug><wp:tag_name><![CDATA[MOBI]]></wp:tag_name></wp:tag>
+	<wp:tag><wp:term_id>13</wp:term_id><wp:tag_slug><![CDATA[mara-lezama]]></wp:tag_slug><wp:tag_name><![CDATA[Mara Lezama]]></wp:tag_name></wp:tag>
+	<wp:tag><wp:term_id>14</wp:term_id><wp:tag_slug><![CDATA[plaza-kukulcan]]></wp:tag_slug><wp:tag_name><![CDATA[Plaza Kukulcán]]></wp:tag_name></wp:tag>
+	<wp:tag><wp:term_id>15</wp:term_id><wp:tag_slug><![CDATA[ruta-27]]></wp:tag_slug><wp:tag_name><![CDATA[Ruta 27]]></wp:tag_name></wp:tag>
+	<wp:tag><wp:term_id>16</wp:term_id><wp:tag_slug><![CDATA[rio-niteroi]]></wp:tag_slug><wp:tag_name><![CDATA[Río-Niterói]]></wp:tag_name></wp:tag>
+	<wp:tag><wp:term_id>17</wp:term_id><wp:tag_slug><![CDATA[semarnat]]></wp:tag_slug><wp:tag_name><![CDATA[SEMARNAT]]></wp:tag_name></wp:tag>
+	<wp:tag><wp:term_id>18</wp:term_id><wp:tag_slug><![CDATA[sict]]></wp:tag_slug><wp:tag_name><![CDATA[SICT]]></wp:tag_name></wp:tag>
+	<wp:tag><wp:term_id>19</wp:term_id><wp:tag_slug><![CDATA[zona-hotelera]]></wp:tag_slug><wp:tag_name><![CDATA[Zona Hotelera]]></wp:tag_name></wp:tag>
+	<wp:tag><wp:term_id>20</wp:term_id><wp:tag_slug><![CDATA[actividades]]></wp:tag_slug><wp:tag_name><![CDATA[actividades]]></wp:tag_name></wp:tag>
+	<wp:tag><wp:term_id>21</wp:term_id><wp:tag_slug><![CDATA[apertura]]></wp:tag_slug><wp:tag_name><![CDATA[apertura]]></wp:tag_name></wp:tag>
+	<wp:tag><wp:term_id>22</wp:term_id><wp:tag_slug><![CDATA[atardecer]]></wp:tag_slug><wp:tag_name><![CDATA[atardecer]]></wp:tag_name></wp:tag>
+	<wp:tag><wp:term_id>23</wp:term_id><wp:tag_slug><![CDATA[avance-de-obra]]></wp:tag_slug><wp:tag_name><![CDATA[avance de obra]]></wp:tag_name></wp:tag>
+	<wp:tag><wp:term_id>24</wp:term_id><wp:tag_slug><![CDATA[balance]]></wp:tag_slug><wp:tag_name><![CDATA[balance]]></wp:tag_name></wp:tag>
+	<wp:tag><wp:term_id>25</wp:term_id><wp:tag_slug><![CDATA[bicicleta]]></wp:tag_slug><wp:tag_name><![CDATA[bicicleta]]></wp:tag_name></wp:tag>
+	<wp:tag><wp:term_id>26</wp:term_id><wp:tag_slug><![CDATA[carril-reversible]]></wp:tag_slug><wp:tag_name><![CDATA[carril reversible]]></wp:tag_name></wp:tag>
+	<wp:tag><wp:term_id>27</wp:term_id><wp:tag_slug><![CDATA[ciclovia]]></wp:tag_slug><wp:tag_name><![CDATA[ciclovía]]></wp:tag_name></wp:tag>
+	<wp:tag><wp:term_id>28</wp:term_id><wp:tag_slug><![CDATA[circulacion]]></wp:tag_slug><wp:tag_name><![CDATA[circulación]]></wp:tag_name></wp:tag>
+	<wp:tag><wp:term_id>29</wp:term_id><wp:tag_slug><![CDATA[domingo-recreativo]]></wp:tag_slug><wp:tag_name><![CDATA[domingo recreativo]]></wp:tag_name></wp:tag>
+	<wp:tag><wp:term_id>30</wp:term_id><wp:tag_slug><![CDATA[drones]]></wp:tag_slug><wp:tag_name><![CDATA[drones]]></wp:tag_name></wp:tag>
+	<wp:tag><wp:term_id>31</wp:term_id><wp:tag_slug><![CDATA[economia]]></wp:tag_slug><wp:tag_name><![CDATA[economía]]></wp:tag_name></wp:tag>
+	<wp:tag><wp:term_id>32</wp:term_id><wp:tag_slug><![CDATA[empleo]]></wp:tag_slug><wp:tag_name><![CDATA[empleo]]></wp:tag_name></wp:tag>
+	<wp:tag><wp:term_id>33</wp:term_id><wp:tag_slug><![CDATA[familia]]></wp:tag_slug><wp:tag_name><![CDATA[familia]]></wp:tag_name></wp:tag>
+	<wp:tag><wp:term_id>34</wp:term_id><wp:tag_slug><![CDATA[fauna]]></wp:tag_slug><wp:tag_name><![CDATA[fauna]]></wp:tag_name></wp:tag>
+	<wp:tag><wp:term_id>35</wp:term_id><wp:tag_slug><![CDATA[fotografia]]></wp:tag_slug><wp:tag_name><![CDATA[fotografía]]></wp:tag_name></wp:tag>
+	<wp:tag><wp:term_id>36</wp:term_id><wp:tag_slug><![CDATA[guia]]></wp:tag_slug><wp:tag_name><![CDATA[guía]]></wp:tag_name></wp:tag>
+	<wp:tag><wp:term_id>37</wp:term_id><wp:tag_slug><![CDATA[horario]]></wp:tag_slug><wp:tag_name><![CDATA[horario]]></wp:tag_name></wp:tag>
+	<wp:tag><wp:term_id>38</wp:term_id><wp:tag_slug><![CDATA[inauguracion]]></wp:tag_slug><wp:tag_name><![CDATA[inauguración]]></wp:tag_name></wp:tag>
+	<wp:tag><wp:term_id>39</wp:term_id><wp:tag_slug><![CDATA[ingenieria]]></wp:tag_slug><wp:tag_name><![CDATA[ingeniería]]></wp:tag_name></wp:tag>
+	<wp:tag><wp:term_id>40</wp:term_id><wp:tag_slug><![CDATA[inversion]]></wp:tag_slug><wp:tag_name><![CDATA[inversión]]></wp:tag_name></wp:tag>
+	<wp:tag><wp:term_id>41</wp:term_id><wp:tag_slug><![CDATA[manglar]]></wp:tag_slug><wp:tag_name><![CDATA[manglar]]></wp:tag_name></wp:tag>
+	<wp:tag><wp:term_id>42</wp:term_id><wp:tag_slug><![CDATA[motocicletas]]></wp:tag_slug><wp:tag_name><![CDATA[motocicletas]]></wp:tag_name></wp:tag>
+	<wp:tag><wp:term_id>43</wp:term_id><wp:tag_slug><![CDATA[movilidad]]></wp:tag_slug><wp:tag_name><![CDATA[movilidad]]></wp:tag_name></wp:tag>
+	<wp:tag><wp:term_id>44</wp:term_id><wp:tag_slug><![CDATA[movilidad-sustentable]]></wp:tag_slug><wp:tag_name><![CDATA[movilidad sustentable]]></wp:tag_name></wp:tag>
+	<wp:tag><wp:term_id>45</wp:term_id><wp:tag_slug><![CDATA[pastos-marinos]]></wp:tag_slug><wp:tag_name><![CDATA[pastos marinos]]></wp:tag_name></wp:tag>
+	<wp:tag><wp:term_id>46</wp:term_id><wp:tag_slug><![CDATA[pruebas-de-carga]]></wp:tag_slug><wp:tag_name><![CDATA[pruebas de carga]]></wp:tag_name></wp:tag>
+	<wp:tag><wp:term_id>47</wp:term_id><wp:tag_slug><![CDATA[que-hacer-en-cancun]]></wp:tag_slug><wp:tag_name><![CDATA[qué hacer en Cancún]]></wp:tag_name></wp:tag>
+	<wp:tag><wp:term_id>48</wp:term_id><wp:tag_slug><![CDATA[reglamento]]></wp:tag_slug><wp:tag_name><![CDATA[reglamento]]></wp:tag_name></wp:tag>
+	<wp:tag><wp:term_id>49</wp:term_id><wp:tag_slug><![CDATA[reglas]]></wp:tag_slug><wp:tag_name><![CDATA[reglas]]></wp:tag_name></wp:tag>
+	<wp:tag><wp:term_id>50</wp:term_id><wp:tag_slug><![CDATA[record]]></wp:tag_slug><wp:tag_name><![CDATA[récord]]></wp:tag_name></wp:tag>
+	<wp:tag><wp:term_id>51</wp:term_id><wp:tag_slug><![CDATA[seguridad-vial]]></wp:tag_slug><wp:tag_name><![CDATA[seguridad vial]]></wp:tag_name></wp:tag>
+	<wp:tag><wp:term_id>52</wp:term_id><wp:tag_slug><![CDATA[sustentabilidad]]></wp:tag_slug><wp:tag_name><![CDATA[sustentabilidad]]></wp:tag_name></wp:tag>
+	<wp:tag><wp:term_id>53</wp:term_id><wp:tag_slug><![CDATA[tarifas]]></wp:tag_slug><wp:tag_name><![CDATA[tarifas]]></wp:tag_name></wp:tag>
+	<wp:tag><wp:term_id>54</wp:term_id><wp:tag_slug><![CDATA[taxis]]></wp:tag_slug><wp:tag_name><![CDATA[taxis]]></wp:tag_name></wp:tag>
+	<wp:tag><wp:term_id>55</wp:term_id><wp:tag_slug><![CDATA[tiempo-de-traslado]]></wp:tag_slug><wp:tag_name><![CDATA[tiempo de traslado]]></wp:tag_name></wp:tag>
+	<wp:tag><wp:term_id>56</wp:term_id><wp:tag_slug><![CDATA[top-down]]></wp:tag_slug><wp:tag_name><![CDATA[top down]]></wp:tag_name></wp:tag>
+	<wp:tag><wp:term_id>57</wp:term_id><wp:tag_slug><![CDATA[transporte-publico]]></wp:tag_slug><wp:tag_name><![CDATA[transporte público]]></wp:tag_name></wp:tag>
+	<item>
+		<title><![CDATA[Inicio]]></title>
+		<link>https://puentenichupte.com/inicio/</link>
+		<pubDate>Wed, 02 Dec 2026 14:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[puentenichupte]]></dc:creator>
+		<guid isPermaLink="false">https://puentenichupte.com/?page_id=1001</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>Portada del sitio. Las secciones de esta página se administran desde Apariencia → Personalizar → Puente Nichupté.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>1001</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-02 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-02 14:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-02 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-02 14:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[inicio]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_theme_image]]></wp:meta_key>
+			<wp:meta_value><![CDATA[puente-nichupte-laguna-turquesa-cancun]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_seo_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Puente Nichupté Cancún 2026: horarios, rutas, reglas y noticias]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_meta_description]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Puente Nichupté en Cancún: horarios, carril reversible, reglas, rutas de transporte, ciclovía, fotos y noticias del puente de 11.2 km sobre la laguna.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_focus_keyword]]></wp:meta_key>
+			<wp:meta_value><![CDATA[puente nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Puente Nichupté Cancún 2026: horarios, rutas, reglas y noticias]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_metadesc]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Puente Nichupté en Cancún: horarios, carril reversible, reglas, rutas de transporte, ciclovía, fotos y noticias del puente de 11.2 km sobre la laguna.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_focuskw]]></wp:meta_key>
+			<wp:meta_value><![CDATA[puente nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Puente Nichupté Cancún 2026: horarios, rutas, reglas y noticias]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_description]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Puente Nichupté en Cancún: horarios, carril reversible, reglas, rutas de transporte, ciclovía, fotos y noticias del puente de 11.2 km sobre la laguna.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_focus_keyword]]></wp:meta_key>
+			<wp:meta_value><![CDATA[puente nichupté]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[El Puente Nichupté: ficha técnica, ubicación e historia]]></title>
+		<link>https://puentenichupte.com/el-puente/</link>
+		<pubDate>Wed, 02 Dec 2026 14:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[puentenichupte]]></dc:creator>
+		<guid isPermaLink="false">https://puentenichupte.com/?page_id=1002</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>El <strong>Puente Vehicular Nichupté</strong> es la segunda conexión vial entre la ciudad de Cancún y su Zona Hotelera. Cruza el Sistema Lagunar Nichupté con 8.8 km de estructura elevada y, sumando sus dos entronques, alcanza 11.2 km. Fue inaugurado el 2 de mayo de 2026 y abrió a la circulación el 6 de mayo de 2026.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Ficha técnica</h2>
+<!-- /wp:heading -->
+
+<!-- wp:html -->
+<table><thead><tr><th>Concepto</th><th>Dato</th></tr></thead><tbody>
+<tr><td>Longitud total</td><td>11.2 km (8.8 km de puente + 2.4 km de entronques)</td></tr>
+<tr><td>Sección vial</td><td>14.9 m de ancho de corona</td></tr>
+<tr><td>Carriles</td><td>3: uno por sentido y uno central reversible</td></tr>
+<tr><td>Velocidad máxima de operación</td><td>60 km/h</td></tr>
+<tr><td>Ciclovía</td><td>Bidireccional, separada del tráfico vehicular</td></tr>
+<tr><td>Elemento icónico</td><td>Puente en arco metálico de alrededor de 100 m sobre el canal de navegación</td></tr>
+<tr><td>Cimentación</td><td>660 pilas: 483 en la laguna y 177 en tramo terrestre</td></tr>
+<tr><td>Ejecutor</td><td>Secretaría de Infraestructura, Comunicaciones y Transportes (SICT)</td></tr>
+<tr><td>Constructora</td><td>Ingenieros Civiles Asociados (ICA)</td></tr>
+<tr><td>Inversión reportada</td><td>Alrededor de 12,000 millones de pesos</td></tr>
+<tr><td>Inauguración</td><td>2 de mayo de 2026</td></tr>
+<tr><td>Apertura a la circulación</td><td>6 de mayo de 2026, 6:30 h</td></tr>
+<tr><td>Peaje</td><td>Gratuito</td></tr>
+</tbody></table>
+<!-- /wp:html -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">¿Dónde está el Puente Nichupté?</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>El trazo une dos puntos estratégicos de Cancún, en el municipio de Benito Juárez, Quintana Roo:</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<ul>
+<li><strong>Entronque oeste (ciudad):</strong> Distribuidor Vial Kabah, junto a la glorieta del Monumento Antigua Torre de Control, donde convergen las avenidas Bonampak, Kabah (Rodrigo Gómez), Tulum y el Bulevar Luis Donaldo Colosio.</li>
+<li><strong>Entronque este (Zona Hotelera):</strong> Bulevar Kukulcán, a la altura del km 13, frente a Plaza Kukulcán.</li>
+</ul>
+<!-- /wp:html -->
+
+<!-- wp:paragraph -->
+<p>Antes del puente, todo el tránsito hacia la Zona Hotelera entraba por los dos extremos del Bulevar Kukulcán. Hoy existe un tercer acceso que además funciona como ruta de evacuación ante huracanes y contingencias.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Equipamiento y seguridad</h2>
+<!-- /wp:heading -->
+
+<!-- wp:html -->
+<ul>
+<li>Pórticos con señalización dinámica que indican si el carril central está abierto (palomita verde) o cerrado (X roja).</li>
+<li>Videovigilancia conectada al centro de mando estatal e iluminación en todo el trayecto.</li>
+<li>Bahías de emergencia a lo largo del puente y canal de navegación con gálibo para embarcaciones.</li>
+</ul>
+<!-- /wp:html -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Un proyecto con componente ambiental</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>La obra se acompañó de un programa ambiental autorizado por la SEMARNAT con 10 programas y 25 subprogramas: restauración de 306 hectáreas de manglar, rehabilitación de 118 hectáreas de pastos marinos, rescate de más de mil ejemplares de flora nativa y reubicación de más de 2,100 ejemplares de fauna. Para no abrir caminos sobre el manglar se utilizó el sistema constructivo <em>top down</em>, por primera vez en México.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Historia en breve</h2>
+<!-- /wp:heading -->
+
+<!-- wp:html -->
+<ul>
+<li><strong>2022:</strong> el proyecto pasa al ámbito federal y arranca la construcción.</li>
+<li><strong>2023–2025:</strong> se levanta la estructura sobre la laguna y se concluyen los trabajos en la zona de manglar.</li>
+<li><strong>Noviembre de 2025:</strong> inicia la conexión con el Bulevar Kukulcán.</li>
+<li><strong>2 de mayo de 2026:</strong> inauguración con la presidenta Claudia Sheinbaum, la gobernadora Mara Lezama y la presidenta municipal Ana Paty Peralta.</li>
+<li><strong>6 de mayo de 2026:</strong> apertura a la circulación.</li>
+<li><strong>Septiembre y noviembre de 2026:</strong> llegan las primeras rutas de transporte público que cruzan el puente.</li>
+</ul>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<p class="pn-sources">Fuentes: SICT, Gobierno de Quintana Roo, Ayuntamiento de Benito Juárez, Proyectos México y medios locales. Las cifras pueden actualizarse conforme a información oficial.</p>
+<!-- /wp:html -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[Datos oficiales, ubicación de los entronques e historia del puente que une el centro de Cancún con la Zona Hotelera.]]></excerpt:encoded>
+		<wp:post_id>1002</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-02 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-02 14:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-02 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-02 14:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[el-puente]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>1</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_theme_image]]></wp:meta_key>
+			<wp:meta_value><![CDATA[puente-nichupte-zona-hotelera-panoramica]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_seo_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Puente Nichupté: ficha técnica, ubicación y datos clave]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_meta_description]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Ficha técnica del Puente Vehicular Nichupté: 11.2 km, 3 carriles, arco metálico, ciclovía, costo, constructor, ubicación de entronques e historia de la obra.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_focus_keyword]]></wp:meta_key>
+			<wp:meta_value><![CDATA[puente nichupté ficha técnica]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Puente Nichupté: ficha técnica, ubicación y datos clave]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_metadesc]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Ficha técnica del Puente Vehicular Nichupté: 11.2 km, 3 carriles, arco metálico, ciclovía, costo, constructor, ubicación de entronques e historia de la obra.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_focuskw]]></wp:meta_key>
+			<wp:meta_value><![CDATA[puente nichupté ficha técnica]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Puente Nichupté: ficha técnica, ubicación y datos clave]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_description]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Ficha técnica del Puente Vehicular Nichupté: 11.2 km, 3 carriles, arco metálico, ciclovía, costo, constructor, ubicación de entronques e historia de la obra.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_focus_keyword]]></wp:meta_key>
+			<wp:meta_value><![CDATA[puente nichupté ficha técnica]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[Cómo usar el Puente Nichupté: horarios, carril reversible y reglas]]></title>
+		<link>https://puentenichupte.com/como-usar-el-puente/</link>
+		<pubDate>Wed, 02 Dec 2026 14:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[puentenichupte]]></dc:creator>
+		<guid isPermaLink="false">https://puentenichupte.com/?page_id=1003</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:html -->
+<div class="pn-box"><p><strong>Resumen rápido:</strong> abierto de 4:30 a 1:00 h · gratis · velocidad máxima 60 km/h · carril central hacia la Zona Hotelera por la mañana y hacia el centro por la tarde · prohibidos carga, peatones y motos de 600 cc o menos.</p></div>
+<!-- /wp:html -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Horario de operación</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>El puente abrió el 6 de mayo de 2026 con horario de 4:30 a 24:00 h. Desde el 25 de mayo, una vez instaladas las protecciones de la ciclovía, el cierre se extendió a la 1:00 h. Los vehículos de emergencia pueden circular las 24 horas.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Cómo funciona el carril reversible</h2>
+<!-- /wp:heading -->
+
+<!-- wp:html -->
+<table><thead><tr><th>Horario</th><th>Sentido del carril central</th></tr></thead><tbody>
+<tr><td>4:30 – 16:00</td><td>Centro → Zona Hotelera</td></tr>
+<tr><td>16:00 – 16:30</td><td>Cerrado: una unidad de apoyo verifica que esté libre</td></tr>
+<tr><td>16:30 – cierre</td><td>Zona Hotelera → Centro</td></tr>
+</tbody></table>
+<!-- /wp:html -->
+
+<!-- wp:paragraph -->
+<p>Fíjate en los pórticos sobre el puente: una <strong>palomita verde</strong> indica que puedes usar el carril; una <strong>X roja</strong> indica que está cerrado en tu sentido.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Velocidad y conducción</h2>
+<!-- /wp:heading -->
+
+<!-- wp:html -->
+<ul>
+<li>Velocidad máxima: <strong>60 km/h</strong>. El cruce completo toma unos 9 a 10 minutos con tránsito fluido.</li>
+<li>No te detengas a tomar fotos ni videos: fue la causa del primer percance registrado tras la apertura.</li>
+<li>Usa las bahías de emergencia solo en caso de avería.</li>
+</ul>
+<!-- /wp:html -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Vehículos permitidos y prohibidos</h2>
+<!-- /wp:heading -->
+
+<!-- wp:html -->
+<ul>
+<li><strong>Permitidos:</strong> automóviles, camionetas, transporte público autorizado, motocicletas de más de 600 cc y vehículos de emergencia.</li>
+<li><strong>Prohibidos:</strong> vehículos de carga, peatones, scooters, patines, patinetas y motocicletas de 600 cc o menos.</li>
+</ul>
+<!-- /wp:html -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Ciclovía</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>La ciclovía bidireccional es exclusiva para bicicletas y vehículos de asistencia eléctrica, con velocidad máxima de 25 km/h. Se cierra cuando el viento supera los 40 km/h.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Transporte público que cruza el puente</h2>
+<!-- /wp:heading -->
+
+<!-- wp:html -->
+<ul>
+<li><strong>Ruta 27 (MOBI):</strong> desde el 2 de septiembre de 2026 conecta Cielo Nuevo con la Zona Hotelera; opera de 5:30 a 2:00 h.</li>
+<li><strong>Ruta Villas del Mar 3 – Puente Nichupté:</strong> desde el 2 de noviembre de 2026, de la avenida Kabah a Punta Nizuc (km 20), de 4:00 a 2:15 h, con salidas cada 12 minutos.</li>
+</ul>
+<!-- /wp:html -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Domingo recreativo</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Las autoridades anunciaron que un domingo al mes el puente se cerraría al tránsito vehicular para uso recreativo y familiar, con vigilancia del C5. Consulta las redes oficiales del Gobierno de Quintana Roo para conocer la fecha de cada edición.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<p class="pn-sources">Información con base en los lineamientos de operación difundidos por el Gobierno de Quintana Roo, la SICT y medios locales en 2026. Ante cualquier cambio, prevalecen los avisos oficiales.</p>
+<!-- /wp:html -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[Todo lo que necesitas saber antes de cruzar: horario, carril reversible, velocidad, vehículos permitidos, ciclovía y transporte público.]]></excerpt:encoded>
+		<wp:post_id>1003</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-02 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-02 14:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-02 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-02 14:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[como-usar-el-puente]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>2</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_theme_image]]></wp:meta_key>
+			<wp:meta_value><![CDATA[puente-nichupte-atardecer-arcos]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_seo_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Horarios del Puente Nichupté, carril reversible y reglas 2026]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_meta_description]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Guía para cruzar el Puente Nichupté: horario de 4:30 a 1:00, cómo funciona el carril reversible, velocidad máxima, vehículos permitidos, ciclovía y transporte.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_focus_keyword]]></wp:meta_key>
+			<wp:meta_value><![CDATA[horario puente nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Horarios del Puente Nichupté, carril reversible y reglas 2026]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_metadesc]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Guía para cruzar el Puente Nichupté: horario de 4:30 a 1:00, cómo funciona el carril reversible, velocidad máxima, vehículos permitidos, ciclovía y transporte.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_focuskw]]></wp:meta_key>
+			<wp:meta_value><![CDATA[horario puente nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Horarios del Puente Nichupté, carril reversible y reglas 2026]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_description]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Guía para cruzar el Puente Nichupté: horario de 4:30 a 1:00, cómo funciona el carril reversible, velocidad máxima, vehículos permitidos, ciclovía y transporte.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_focus_keyword]]></wp:meta_key>
+			<wp:meta_value><![CDATA[horario puente nichupté]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[Preguntas frecuentes sobre el Puente Nichupté]]></title>
+		<link>https://puentenichupte.com/preguntas-frecuentes/</link>
+		<pubDate>Wed, 02 Dec 2026 14:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[puentenichupte]]></dc:creator>
+		<guid isPermaLink="false">https://puentenichupte.com/?page_id=1004</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:html -->
+<div class="pn-faq">
+<details open><summary>¿Cuánto cuesta cruzar el Puente Nichupté?</summary><p>Nada. El puente es gratuito y no tiene casetas de peaje.</p></details>
+<details><summary>¿A qué hora abre y cierra el puente?</summary><p>Opera de 4:30 a 1:00 h desde el 25 de mayo de 2026. Los vehículos de emergencia circulan las 24 horas.</p></details>
+<details><summary>¿Cómo sé si puedo usar el carril central?</summary><p>Mira los pórticos: palomita verde, carril abierto; X roja, carril cerrado. Por la mañana va hacia la Zona Hotelera y por la tarde hacia el centro.</p></details>
+<details><summary>¿Cuál es el límite de velocidad?</summary><p>60 km/h en todo el trayecto.</p></details>
+<details><summary>¿Pueden pasar motocicletas?</summary><p>Solo motocicletas de más de 600 cc. Las de 600 cc o menos tienen prohibido el acceso.</p></details>
+<details><summary>¿Se puede cruzar caminando?</summary><p>No en operación normal. El acceso peatonal se permite únicamente en los domingos recreativos que anuncien las autoridades.</p></details>
+<details><summary>¿Hay ciclovía?</summary><p>Sí, bidireccional y protegida, para bicicletas y vehículos de asistencia eléctrica a máximo 25 km/h.</p></details>
+<details><summary>¿Qué camiones cruzan el puente?</summary><p>La Ruta 27 de MOBI (Cielo Nuevo–Zona Hotelera) y la ruta Villas del Mar 3–Puente Nichupté (avenida Kabah–Punta Nizuc).</p></details>
+<details><summary>¿Dónde empieza y dónde termina?</summary><p>Empieza en el Distribuidor Vial Kabah, en el centro de Cancún, y termina en el km 13 del Bulevar Kukulcán, frente a Plaza Kukulcán.</p></details>
+<details><summary>¿Cuánto tiempo se tarda en cruzar?</summary><p>Entre 9 y 10 minutos con tránsito fluido. En días de alta afluencia el tiempo puede aumentar.</p></details>
+<details><summary>¿Cuánto mide el Puente Nichupté?</summary><p>11.2 km en total, de los cuales 8.8 km están sobre la laguna. Es el segundo puente sobre agua más largo de América Latina, después del Río-Niterói en Brasil.</p></details>
+<details><summary>¿Pueden pasar camiones de carga?</summary><p>No. Los vehículos de carga tienen prohibido circular por el puente.</p></details>
+</div>
+<!-- /wp:html -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[Las dudas más comunes sobre el puente, respondidas en un solo lugar.]]></excerpt:encoded>
+		<wp:post_id>1004</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-02 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-02 14:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-02 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-02 14:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[preguntas-frecuentes]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>3</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_theme_image]]></wp:meta_key>
+			<wp:meta_value><![CDATA[puente-nichupte-curva-sobre-la-laguna]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_seo_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Preguntas frecuentes del Puente Nichupté | Cancún]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_meta_description]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Respuestas rápidas: ¿cuesta cruzar el Puente Nichupté?, ¿a qué hora abre?, ¿pueden pasar motos?, ¿hay camión?, ¿cuánto mide? y más dudas resueltas.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_focus_keyword]]></wp:meta_key>
+			<wp:meta_value><![CDATA[puente nichupté preguntas frecuentes]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Preguntas frecuentes del Puente Nichupté | Cancún]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_metadesc]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Respuestas rápidas: ¿cuesta cruzar el Puente Nichupté?, ¿a qué hora abre?, ¿pueden pasar motos?, ¿hay camión?, ¿cuánto mide? y más dudas resueltas.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_focuskw]]></wp:meta_key>
+			<wp:meta_value><![CDATA[puente nichupté preguntas frecuentes]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Preguntas frecuentes del Puente Nichupté | Cancún]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_description]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Respuestas rápidas: ¿cuesta cruzar el Puente Nichupté?, ¿a qué hora abre?, ¿pueden pasar motos?, ¿hay camión?, ¿cuánto mide? y más dudas resueltas.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_focus_keyword]]></wp:meta_key>
+			<wp:meta_value><![CDATA[puente nichupté preguntas frecuentes]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[Galería de fotos del Puente Nichupté]]></title>
+		<link>https://puentenichupte.com/galeria/</link>
+		<pubDate>Wed, 02 Dec 2026 14:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[puentenichupte]]></dc:creator>
+		<guid isPermaLink="false">https://puentenichupte.com/?page_id=1005</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:heading -->
+<h2 class="wp-block-heading">¿Tienes fotos del puente?</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Si eres fotógrafo, piloto de dron o simplemente capturaste un gran momento sobre la laguna, compártelo con nosotros desde la página de contacto. Damos crédito a cada autor.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[Vistas aéreas, atardeceres, manglar y la Zona Hotelera: el puente desde todos sus ángulos.]]></excerpt:encoded>
+		<wp:post_id>1005</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-02 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-02 14:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-02 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-02 14:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[galeria]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>4</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_theme_image]]></wp:meta_key>
+			<wp:meta_value><![CDATA[puente-nichupte-manglar-vista-aerea]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_seo_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Fotos del Puente Nichupté: galería aérea de Cancún]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_meta_description]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Galería de fotos del Puente Nichupté en Cancún: vistas aéreas, atardeceres, manglar, arco metálico y la Zona Hotelera. Imágenes de la obra y del puente en operación.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_focus_keyword]]></wp:meta_key>
+			<wp:meta_value><![CDATA[fotos puente nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Fotos del Puente Nichupté: galería aérea de Cancún]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_metadesc]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Galería de fotos del Puente Nichupté en Cancún: vistas aéreas, atardeceres, manglar, arco metálico y la Zona Hotelera. Imágenes de la obra y del puente en operación.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_focuskw]]></wp:meta_key>
+			<wp:meta_value><![CDATA[fotos puente nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Fotos del Puente Nichupté: galería aérea de Cancún]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_description]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Galería de fotos del Puente Nichupté en Cancún: vistas aéreas, atardeceres, manglar, arco metálico y la Zona Hotelera. Imágenes de la obra y del puente en operación.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_focus_keyword]]></wp:meta_key>
+			<wp:meta_value><![CDATA[fotos puente nichupté]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[Noticias]]></title>
+		<link>https://puentenichupte.com/noticias/</link>
+		<pubDate>Wed, 02 Dec 2026 14:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[puentenichupte]]></dc:creator>
+		<guid isPermaLink="false">https://puentenichupte.com/?page_id=1006</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>1006</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-02 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-02 14:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-02 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-02 14:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[noticias]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>5</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_theme_image]]></wp:meta_key>
+			<wp:meta_value><![CDATA[puente-nichupte-laguna-turquesa-cancun]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_seo_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Noticias del Puente Nichupté | Cancún 2026]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_meta_description]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Noticias, guías y reportajes del Puente Nichupté en Cancún: inauguración, apertura, transporte público, ciclovía, medio ambiente y movilidad.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_focus_keyword]]></wp:meta_key>
+			<wp:meta_value><![CDATA[noticias puente nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Noticias del Puente Nichupté | Cancún 2026]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_metadesc]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Noticias, guías y reportajes del Puente Nichupté en Cancún: inauguración, apertura, transporte público, ciclovía, medio ambiente y movilidad.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_focuskw]]></wp:meta_key>
+			<wp:meta_value><![CDATA[noticias puente nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Noticias del Puente Nichupté | Cancún 2026]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_description]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Noticias, guías y reportajes del Puente Nichupté en Cancún: inauguración, apertura, transporte público, ciclovía, medio ambiente y movilidad.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_focus_keyword]]></wp:meta_key>
+			<wp:meta_value><![CDATA[noticias puente nichupté]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[Anúnciate en puentenichupte.com]]></title>
+		<link>https://puentenichupte.com/anunciate/</link>
+		<pubDate>Wed, 02 Dec 2026 14:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[puentenichupte]]></dc:creator>
+		<guid isPermaLink="false">https://puentenichupte.com/?page_id=1007</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>El Puente Nichupté se convirtió en el tema de movilidad más buscado de Cancún en 2026. Cada día, residentes y visitantes consultan horarios, rutas de camión, reglas y fotos del puente. <strong>puentenichupte.com</strong> concentra esa intención de búsqueda en un solo lugar, y tu marca puede estar ahí.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">¿A quién llegas?</h2>
+<!-- /wp:heading -->
+
+<!-- wp:html -->
+<ul>
+<li>Trabajadores que se trasladan diariamente entre la ciudad y la Zona Hotelera.</li>
+<li>Turistas nacionales e internacionales que planean cómo moverse en Cancún.</li>
+<li>Familias locales que buscan actividades, rutas y lugares cerca de los dos extremos del puente.</li>
+<li>Inversionistas y compradores interesados en zonas con mejor conectividad.</li>
+</ul>
+<!-- /wp:html -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Formatos disponibles</h2>
+<!-- /wp:heading -->
+
+<!-- wp:html -->
+<table><thead><tr><th>Formato</th><th>Ideal para</th></tr></thead><tbody>
+<tr><td>Banner en guía de horarios y transporte</td><td>Restaurantes, gasolineras, servicios y comercios de paso</td></tr>
+<tr><td>Patrocinio de la galería de fotos</td><td>Hoteles, tours aéreos, fotografía y experiencias</td></tr>
+<tr><td>Artículo patrocinado posicionado en Google</td><td>Desarrollos inmobiliarios, hospitales, escuelas y marcas</td></tr>
+<tr><td>Directorio “Cerca del puente”</td><td>Negocios en Kabah, Colosio, Bonampak y Zona Hotelera km 9–20</td></tr>
+<tr><td>Campañas en redes sociales del sitio</td><td>Lanzamientos, eventos y promociones de temporada</td></tr>
+</tbody></table>
+<!-- /wp:html -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Cómo trabajamos</h2>
+<!-- /wp:heading -->
+
+<!-- wp:html -->
+<ol>
+<li>Nos cuentas tu objetivo y presupuesto en el formulario.</li>
+<li>Te enviamos una propuesta con formatos, ubicación y métricas en 24 horas hábiles.</li>
+<li>Publicamos y te compartimos un reporte mensual de impresiones y clics.</li>
+</ol>
+<!-- /wp:html -->
+
+<!-- wp:paragraph -->
+<p>Completa el formulario de abajo y elige “Publicidad y patrocinio en el sitio”.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[Pon tu marca frente a quienes cruzan, consultan y comparten el Puente Nichupté.]]></excerpt:encoded>
+		<wp:post_id>1007</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-02 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-02 14:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-02 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-02 14:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[anunciate]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>6</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_theme_image]]></wp:meta_key>
+			<wp:meta_value><![CDATA[puente-nichupte-desde-zona-hotelera]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_seo_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Publicidad en Cancún: anúnciate en puentenichupte.com]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_meta_description]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Llega a residentes y turistas de Cancún que consultan el Puente Nichupté. Banners, artículos patrocinados y paquetes para hoteles, tours, restaurantes e inmobiliarias.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_focus_keyword]]></wp:meta_key>
+			<wp:meta_value><![CDATA[publicidad en cancún]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Publicidad en Cancún: anúnciate en puentenichupte.com]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_metadesc]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Llega a residentes y turistas de Cancún que consultan el Puente Nichupté. Banners, artículos patrocinados y paquetes para hoteles, tours, restaurantes e inmobiliarias.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_focuskw]]></wp:meta_key>
+			<wp:meta_value><![CDATA[publicidad en cancún]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Publicidad en Cancún: anúnciate en puentenichupte.com]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_description]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Llega a residentes y turistas de Cancún que consultan el Puente Nichupté. Banners, artículos patrocinados y paquetes para hoteles, tours, restaurantes e inmobiliarias.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_focus_keyword]]></wp:meta_key>
+			<wp:meta_value><![CDATA[publicidad en cancún]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[Contacto]]></title>
+		<link>https://puentenichupte.com/contacto/</link>
+		<pubDate>Wed, 02 Dec 2026 14:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[puentenichupte]]></dc:creator>
+		<guid isPermaLink="false">https://puentenichupte.com/?page_id=1008</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[Publicidad, alianzas, prensa o dudas sobre el puente: escríbenos y te respondemos en menos de 24 horas hábiles.]]></excerpt:encoded>
+		<wp:post_id>1008</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-02 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-02 14:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-02 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-02 14:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[contacto]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>7</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_theme_image]]></wp:meta_key>
+			<wp:meta_value><![CDATA[puente-nichupte-atardecer-arcos]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_seo_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Contacto | puentenichupte.com]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_meta_description]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Contacta a puentenichupte.com para publicidad, alianzas, prensa o dudas sobre el Puente Nichupté en Cancún. Respuesta en menos de 24 horas hábiles.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_focus_keyword]]></wp:meta_key>
+			<wp:meta_value><![CDATA[contacto puente nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Contacto | puentenichupte.com]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_metadesc]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Contacta a puentenichupte.com para publicidad, alianzas, prensa o dudas sobre el Puente Nichupté en Cancún. Respuesta en menos de 24 horas hábiles.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_focuskw]]></wp:meta_key>
+			<wp:meta_value><![CDATA[contacto puente nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Contacto | puentenichupte.com]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_description]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Contacta a puentenichupte.com para publicidad, alianzas, prensa o dudas sobre el Puente Nichupté en Cancún. Respuesta en menos de 24 horas hábiles.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_focus_keyword]]></wp:meta_key>
+			<wp:meta_value><![CDATA[contacto puente nichupté]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[Aviso de privacidad]]></title>
+		<link>https://puentenichupte.com/aviso-de-privacidad/</link>
+		<pubDate>Wed, 02 Dec 2026 14:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[puentenichupte]]></dc:creator>
+		<guid isPermaLink="false">https://puentenichupte.com/?page_id=1009</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p><strong>puentenichupte.com</strong> (en adelante, “el Sitio”), con domicilio en Cancún, Quintana Roo, México, es responsable del tratamiento de los datos personales que nos proporciones, conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Datos que recabamos</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>A través del formulario de contacto recabamos: nombre, correo electrónico, teléfono, empresa y el contenido de tu mensaje. No solicitamos datos sensibles.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Finalidades</h2>
+<!-- /wp:heading -->
+
+<!-- wp:html -->
+<ul><li>Responder tus solicitudes de información, publicidad, alianzas o prensa.</li><li>Enviarte propuestas comerciales que hayas solicitado.</li><li>Elaborar estadísticas internas de atención.</li></ul>
+<!-- /wp:html -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Transferencias</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>No vendemos ni compartimos tus datos con terceros, salvo proveedores tecnológicos necesarios para operar el Sitio (alojamiento y correo) o cuando lo requiera una autoridad competente.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Derechos ARCO</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Puedes acceder, rectificar, cancelar u oponerte al tratamiento de tus datos, así como revocar tu consentimiento, escribiendo al correo indicado en la página de contacto con el asunto “Derechos ARCO”. Responderemos en un plazo máximo de 20 días hábiles.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Cookies</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>El Sitio utiliza cookies propias y de terceros (como Google Analytics) para medir visitas y mejorar la experiencia. Puedes deshabilitarlas desde la configuración de tu navegador.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Cambios</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Cualquier modificación a este aviso se publicará en esta página.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><em>Última actualización: diciembre de 2026.</em></p>
+<!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>1009</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-02 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-02 14:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-02 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-02 14:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[aviso-de-privacidad]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>8</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_theme_image]]></wp:meta_key>
+			<wp:meta_value><![CDATA[puente-nichupte-curva-sobre-la-laguna]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_seo_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Aviso de privacidad | puentenichupte.com]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_meta_description]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Aviso de privacidad de puentenichupte.com conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_focus_keyword]]></wp:meta_key>
+			<wp:meta_value><![CDATA[aviso de privacidad]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Aviso de privacidad | puentenichupte.com]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_metadesc]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Aviso de privacidad de puentenichupte.com conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_focuskw]]></wp:meta_key>
+			<wp:meta_value><![CDATA[aviso de privacidad]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Aviso de privacidad | puentenichupte.com]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_description]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Aviso de privacidad de puentenichupte.com conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_focus_keyword]]></wp:meta_key>
+			<wp:meta_value><![CDATA[aviso de privacidad]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[Puente Nichupté al 97%: la etapa final de balizamiento y pruebas de carga]]></title>
+		<link>https://puentenichupte.com/puente-nichupte-97-por-ciento-avance-etapa-final/</link>
+		<pubDate>Fri, 10 Apr 2026 14:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[puentenichupte]]></dc:creator>
+		<guid isPermaLink="false">https://puentenichupte.com/?p=1010</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:html -->
+<div class="pn-box"><p><strong>Actualización:</strong> el puente fue inaugurado el 2 de mayo de 2026 y abrió a la circulación el 6 de mayo. Consulta la <a href="/como-usar-el-puente/">guía de uso vigente</a>.</p></div>
+<!-- /wp:html -->
+
+<!-- wp:paragraph -->
+<p>A inicios de abril de 2026, el Gobierno de México informó que el Puente Vehicular Nichupté había alcanzado un <strong>97% de avance</strong>. Los trabajos se concentraban en tres frentes finales: acabados, balizamiento de carriles y pruebas de carga estructural.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">¿Qué son las pruebas de carga?</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Antes de abrir un puente al público, los ingenieros colocan sobre la estructura vehículos con peso conocido y miden cómo responde cada tramo. Así se verifica que la deformación quede dentro de lo calculado en el proyecto. En un puente de 8.8 km sobre agua, este proceso se realiza por secciones.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Balizamiento y señalización</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>El balizamiento incluye las líneas de los tres carriles, las marcas del carril reversible y la señalización de la ciclovía. También se instalaron los pórticos que, ya en operación, indican con una palomita verde o una X roja si el carril central está disponible.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">El costo de la recta final</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>En la misma etapa se informó una inversión de 3,839 millones de pesos para 2025–2026, que se suma a lo invertido en años previos. El costo total reportado supera los 12,000 millones de pesos, más del doble del presupuesto original de licitación, un tema que generó debate público.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<p class="pn-sources">Fuentes: conferencias del Gobierno de México (marzo–abril de 2026), Proyectos México y medios locales.</p>
+<!-- /wp:html -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[En abril de 2026 el Puente Nichupté llegó al 97% de avance con trabajos de acabados, balizamiento y pruebas de carga antes de su inauguración.]]></excerpt:encoded>
+		<wp:post_id>1010</wp:post_id>
+		<wp:post_date><![CDATA[2026-04-10 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-04-10 14:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-04-10 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-04-10 14:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[puente-nichupte-97-por-ciento-avance-etapa-final]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="historia-de-la-obra"><![CDATA[Historia de la obra]]></category>
+		<category domain="post_tag" nicename="avance-de-obra"><![CDATA[avance de obra]]></category>
+		<category domain="post_tag" nicename="sict"><![CDATA[SICT]]></category>
+		<category domain="post_tag" nicename="pruebas-de-carga"><![CDATA[pruebas de carga]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_theme_image]]></wp:meta_key>
+			<wp:meta_value><![CDATA[puente-nichupte-construccion-laguna]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_seo_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Puente Nichupté al 97%]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_meta_description]]></wp:meta_key>
+			<wp:meta_value><![CDATA[En abril de 2026 el Puente Nichupté llegó al 97% de avance con trabajos de acabados, balizamiento y pruebas de carga antes de su inauguración.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_focus_keyword]]></wp:meta_key>
+			<wp:meta_value><![CDATA[avance puente nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Puente Nichupté al 97%]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_metadesc]]></wp:meta_key>
+			<wp:meta_value><![CDATA[En abril de 2026 el Puente Nichupté llegó al 97% de avance con trabajos de acabados, balizamiento y pruebas de carga antes de su inauguración.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_focuskw]]></wp:meta_key>
+			<wp:meta_value><![CDATA[avance puente nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Puente Nichupté al 97%]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_description]]></wp:meta_key>
+			<wp:meta_value><![CDATA[En abril de 2026 el Puente Nichupté llegó al 97% de avance con trabajos de acabados, balizamiento y pruebas de carga antes de su inauguración.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_focus_keyword]]></wp:meta_key>
+			<wp:meta_value><![CDATA[avance puente nichupté]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[306 hectáreas de manglar: el programa ambiental más grande de la SICT]]></title>
+		<link>https://puentenichupte.com/puente-nichupte-restauracion-manglar-306-hectareas/</link>
+		<pubDate>Sat, 18 Apr 2026 15:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[puentenichupte]]></dc:creator>
+		<guid isPermaLink="false">https://puentenichupte.com/?p=1011</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>El Puente Nichupté cruza uno de los ecosistemas más sensibles del Caribe mexicano: el Sistema Lagunar Nichupté y su franja de manglar. Por eso la obra se autorizó con una Manifestación de Impacto Ambiental Regional que incluye <strong>10 programas y 25 subprogramas</strong> de prevención, mitigación, compensación y monitoreo.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Las cifras del programa</h2>
+<!-- /wp:heading -->
+
+<!-- wp:html -->
+<ul>
+<li><strong>306 hectáreas</strong> de restauración de manglar, el programa de este tipo más grande en la historia de la SICT.</li>
+<li><strong>118 hectáreas</strong> de pastos marinos rehabilitados.</li>
+<li><strong>1,168 ejemplares</strong> de vegetación nativa rescatados.</li>
+<li><strong>Más de 2,100 ejemplares</strong> de fauna reubicados.</li>
+</ul>
+<!-- /wp:html -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">¿Por qué importa el manglar?</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>El manglar protege la costa de marejadas, filtra el agua de la laguna y funciona como criadero de peces y aves. En Cancún, además, es una barrera natural frente a huracanes. Cualquier obra en la zona debe compensar el área afectada y vigilar la calidad del agua durante años.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Lee también: <a href="/legado-ambiental-puente-nichupte-manglar-fauna/">El legado ambiental del Puente Nichupté</a>.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<p class="pn-sources">Fuente: SICT, comunicados de prensa 2025–2026.</p>
+<!-- /wp:html -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[El Puente Nichupté incluye 10 programas ambientales: 306 ha de manglar restauradas, 118 ha de pastos marinos y más de 2,100 animales reubicados.]]></excerpt:encoded>
+		<wp:post_id>1011</wp:post_id>
+		<wp:post_date><![CDATA[2026-04-18 10:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-04-18 15:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-04-18 10:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-04-18 15:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[puente-nichupte-restauracion-manglar-306-hectareas]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="medio-ambiente"><![CDATA[Medio ambiente]]></category>
+		<category domain="post_tag" nicename="manglar"><![CDATA[manglar]]></category>
+		<category domain="post_tag" nicename="semarnat"><![CDATA[SEMARNAT]]></category>
+		<category domain="post_tag" nicename="laguna-nichupte"><![CDATA[Laguna Nichupté]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_theme_image]]></wp:meta_key>
+			<wp:meta_value><![CDATA[puente-nichupte-manglar-vista-aerea]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_seo_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[306 hectáreas de manglar]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_meta_description]]></wp:meta_key>
+			<wp:meta_value><![CDATA[El Puente Nichupté incluye 10 programas ambientales: 306 ha de manglar restauradas, 118 ha de pastos marinos y más de 2,100 animales reubicados.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_focus_keyword]]></wp:meta_key>
+			<wp:meta_value><![CDATA[puente nichupté manglar]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[306 hectáreas de manglar]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_metadesc]]></wp:meta_key>
+			<wp:meta_value><![CDATA[El Puente Nichupté incluye 10 programas ambientales: 306 ha de manglar restauradas, 118 ha de pastos marinos y más de 2,100 animales reubicados.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_focuskw]]></wp:meta_key>
+			<wp:meta_value><![CDATA[puente nichupté manglar]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[306 hectáreas de manglar]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_description]]></wp:meta_key>
+			<wp:meta_value><![CDATA[El Puente Nichupté incluye 10 programas ambientales: 306 ha de manglar restauradas, 118 ha de pastos marinos y más de 2,100 animales reubicados.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_focus_keyword]]></wp:meta_key>
+			<wp:meta_value><![CDATA[puente nichupté manglar]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[Top down: la tecnología que construyó el Puente Nichupté sin tocar el manglar]]></title>
+		<link>https://puentenichupte.com/puente-nichupte-tecnologia-top-down-manglar/</link>
+		<pubDate>Mon, 20 Apr 2026 15:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[puentenichupte]]></dc:creator>
+		<guid isPermaLink="false">https://puentenichupte.com/?p=1012</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>Una de las preguntas más frecuentes durante la construcción fue cómo levantar un puente sobre manglar sin destruirlo. La respuesta fue el sistema <strong>top down</strong>, utilizado por primera vez en México en esta obra.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">¿Cómo funciona?</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>En lugar de abrir caminos de acceso y plataformas sobre el terreno, una gran estructura metálica avanza apoyada sobre lo ya construido. Desde ahí perfora, cuela pilotes y coloca las piezas del siguiente tramo. La maquinaria nunca toca el suelo del manglar.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Beneficios</h2>
+<!-- /wp:heading -->
+
+<!-- wp:html -->
+<ul>
+<li>Menor huella sobre la vegetación y el suelo.</li>
+<li>Sin rellenos que alteren el flujo natural del agua.</li>
+<li>Trabajo continuo aun en terreno inundable.</li>
+</ul>
+<!-- /wp:html -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Fin de una etapa</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>En agosto de 2025 la SICT informó que el equipo top down concluyó su labor en el tramo de manglar y fue desmontado para trasladarse a un patio de resguardo de la constructora ICA.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<p class="pn-sources">Fuentes: Gobierno de Quintana Roo y SICT, 2025.</p>
+<!-- /wp:html -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[El Puente Nichupté fue la primera obra en México en usar el sistema top down, que construye desde arriba sin abrir caminos en el manglar.]]></excerpt:encoded>
+		<wp:post_id>1012</wp:post_id>
+		<wp:post_date><![CDATA[2026-04-20 10:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-04-20 15:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-04-20 10:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-04-20 15:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[puente-nichupte-tecnologia-top-down-manglar]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="historia-de-la-obra"><![CDATA[Historia de la obra]]></category>
+		<category domain="post_tag" nicename="top-down"><![CDATA[top down]]></category>
+		<category domain="post_tag" nicename="ingenieria"><![CDATA[ingeniería]]></category>
+		<category domain="post_tag" nicename="ica"><![CDATA[ICA]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_theme_image]]></wp:meta_key>
+			<wp:meta_value><![CDATA[puente-nichupte-arco-manglar-vertical]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_seo_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Top down]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_meta_description]]></wp:meta_key>
+			<wp:meta_value><![CDATA[El Puente Nichupté fue la primera obra en México en usar el sistema top down, que construye desde arriba sin abrir caminos en el manglar.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_focus_keyword]]></wp:meta_key>
+			<wp:meta_value><![CDATA[top down puente nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Top down]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_metadesc]]></wp:meta_key>
+			<wp:meta_value><![CDATA[El Puente Nichupté fue la primera obra en México en usar el sistema top down, que construye desde arriba sin abrir caminos en el manglar.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_focuskw]]></wp:meta_key>
+			<wp:meta_value><![CDATA[top down puente nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Top down]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_description]]></wp:meta_key>
+			<wp:meta_value><![CDATA[El Puente Nichupté fue la primera obra en México en usar el sistema top down, que construye desde arriba sin abrir caminos en el manglar.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_focus_keyword]]></wp:meta_key>
+			<wp:meta_value><![CDATA[top down puente nichupté]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[De 55 a 10 minutos: cuánto tiempo ahorras con el Puente Nichupté]]></title>
+		<link>https://puentenichupte.com/puente-nichupte-ahorro-tiempo-traslado/</link>
+		<pubDate>Wed, 22 Apr 2026 15:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[puentenichupte]]></dc:creator>
+		<guid isPermaLink="false">https://puentenichupte.com/?p=1013</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>Durante décadas, la única forma de entrar a la Zona Hotelera de Cancún fue el Bulevar Kukulcán, por sus extremos norte o sur. En horas pico, el trayecto desde el centro podía superar los 50 minutos.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">El cambio con el puente</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>El Puente Nichupté une el Distribuidor Vial Kabah con el km 13 del Bulevar Kukulcán. A la velocidad máxima de 60 km/h, el cruce toma entre <strong>9 y 10 minutos</strong>. Las autoridades estiman ahorros de hasta 45 minutos por viaje según el origen y la hora.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<table><thead><tr><th>Concepto</th><th>Antes</th><th>Con el puente</th></tr></thead><tbody>
+<tr><td>Accesos a Zona Hotelera</td><td>2</td><td>3</td></tr>
+<tr><td>Tiempo centro → km 13</td><td>45 a 90 min en hora pico</td><td>10 a 15 min</td></tr>
+<tr><td>Costo</td><td>—</td><td>Gratis</td></tr>
+</tbody></table>
+<!-- /wp:html -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">¿Siempre serán 10 minutos?</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>No. En días de alta afluencia, como el Día de las Madres de 2026, se registraron filas en los accesos. El carril reversible ayuda a equilibrar la demanda: por la mañana suma capacidad hacia la Zona Hotelera y por la tarde hacia la ciudad.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<p class="pn-sources">Fuentes: SICT, Gobierno de Quintana Roo y reportes de medios locales, 2026.</p>
+<!-- /wp:html -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[Antes del puente, llegar a la Zona Hotelera podía tomar más de 50 minutos en hora pico. Con el Puente Nichupté el cruce dura unos 10 minutos.]]></excerpt:encoded>
+		<wp:post_id>1013</wp:post_id>
+		<wp:post_date><![CDATA[2026-04-22 10:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-04-22 15:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-04-22 10:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-04-22 15:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[puente-nichupte-ahorro-tiempo-traslado]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="movilidad-y-transporte"><![CDATA[Movilidad y transporte]]></category>
+		<category domain="post_tag" nicename="tiempo-de-traslado"><![CDATA[tiempo de traslado]]></category>
+		<category domain="post_tag" nicename="bulevar-kukulcan"><![CDATA[Bulevar Kukulcán]]></category>
+		<category domain="post_tag" nicename="movilidad"><![CDATA[movilidad]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_theme_image]]></wp:meta_key>
+			<wp:meta_value><![CDATA[puente-nichupte-laguna-turquesa-cancun]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_seo_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[De 55 a 10 minutos]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_meta_description]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Antes del puente, llegar a la Zona Hotelera podía tomar más de 50 minutos en hora pico. Con el Puente Nichupté el cruce dura unos 10 minutos.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_focus_keyword]]></wp:meta_key>
+			<wp:meta_value><![CDATA[cuánto tiempo se ahorra puente nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[De 55 a 10 minutos]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_metadesc]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Antes del puente, llegar a la Zona Hotelera podía tomar más de 50 minutos en hora pico. Con el Puente Nichupté el cruce dura unos 10 minutos.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_focuskw]]></wp:meta_key>
+			<wp:meta_value><![CDATA[cuánto tiempo se ahorra puente nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[De 55 a 10 minutos]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_description]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Antes del puente, llegar a la Zona Hotelera podía tomar más de 50 minutos en hora pico. Con el Puente Nichupté el cruce dura unos 10 minutos.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_focus_keyword]]></wp:meta_key>
+			<wp:meta_value><![CDATA[cuánto tiempo se ahorra puente nichupté]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[Más de 51 mil empleos: el impacto económico de construir el Puente Nichupté]]></title>
+		<link>https://puentenichupte.com/puente-nichupte-empleos-generados/</link>
+		<pubDate>Fri, 24 Apr 2026 15:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[puentenichupte]]></dc:creator>
+		<guid isPermaLink="false">https://puentenichupte.com/?p=1014</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>Según la SICT, la construcción del Puente Nichupté generó alrededor de <strong>51 mil empleos directos e indirectos</strong> durante sus casi cuatro años de obra, en seis frentes de trabajo simultáneos en su etapa más intensa.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Una derrama que va más allá de la obra</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Además de los trabajadores en sitio, la obra demandó transporte de materiales, alimentos, hospedaje, talleres y servicios técnicos en Cancún y la región. Con el puente en operación, el beneficio se traslada a la productividad: menos horas en el tráfico para quienes trabajan en la Zona Hotelera.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Inversión</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>El costo final reportado ronda los 12,000 millones de pesos. Es una de las obras públicas más grandes del sureste de México en la última década.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<p class="pn-sources">Fuentes: SICT y Proyectos México.</p>
+<!-- /wp:html -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[La construcción del Puente Nichupté generó alrededor de 51 mil empleos directos e indirectos y una inversión superior a 12 mil millones de pesos.]]></excerpt:encoded>
+		<wp:post_id>1014</wp:post_id>
+		<wp:post_date><![CDATA[2026-04-24 10:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-04-24 15:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-04-24 10:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-04-24 15:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[puente-nichupte-empleos-generados]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="noticias"><![CDATA[Noticias]]></category>
+		<category domain="post_tag" nicename="empleo"><![CDATA[empleo]]></category>
+		<category domain="post_tag" nicename="economia"><![CDATA[economía]]></category>
+		<category domain="post_tag" nicename="inversion"><![CDATA[inversión]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_theme_image]]></wp:meta_key>
+			<wp:meta_value><![CDATA[puente-nichupte-construccion-laguna]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_seo_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Más de 51 mil empleos]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_meta_description]]></wp:meta_key>
+			<wp:meta_value><![CDATA[La construcción del Puente Nichupté generó alrededor de 51 mil empleos directos e indirectos y una inversión superior a 12 mil millones de pesos.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_focus_keyword]]></wp:meta_key>
+			<wp:meta_value><![CDATA[empleos puente nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Más de 51 mil empleos]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_metadesc]]></wp:meta_key>
+			<wp:meta_value><![CDATA[La construcción del Puente Nichupté generó alrededor de 51 mil empleos directos e indirectos y una inversión superior a 12 mil millones de pesos.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_focuskw]]></wp:meta_key>
+			<wp:meta_value><![CDATA[empleos puente nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Más de 51 mil empleos]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_description]]></wp:meta_key>
+			<wp:meta_value><![CDATA[La construcción del Puente Nichupté generó alrededor de 51 mil empleos directos e indirectos y una inversión superior a 12 mil millones de pesos.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_focus_keyword]]></wp:meta_key>
+			<wp:meta_value><![CDATA[empleos puente nichupté]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[Inauguración confirmada: el Puente Nichupté abre con fiesta familiar]]></title>
+		<link>https://puentenichupte.com/puente-nichupte-fecha-inauguracion-confirmada/</link>
+		<pubDate>Mon, 27 Apr 2026 15:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[puentenichupte]]></dc:creator>
+		<guid isPermaLink="false">https://puentenichupte.com/?p=1015</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:html -->
+<div class="pn-box"><p><strong>Actualización:</strong> la inauguración se realizó el sábado 2 de mayo de 2026. Lee <a href="/asi-fue-inauguracion-puente-nichupte/">cómo fue la ceremonia</a>.</p></div>
+<!-- /wp:html -->
+
+<!-- wp:paragraph -->
+<p>A finales de abril de 2026, la gobernadora Mara Lezama confirmó que faltaba alrededor de una semana para inaugurar el Puente Nichupté junto con la presidenta Claudia Sheinbaum. La celebración se planeó para el fin de semana del 2 y 3 de mayo.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Actividades anunciadas</h2>
+<!-- /wp:heading -->
+
+<!-- wp:html -->
+<ul>
+<li>Un recorrido recreativo (Social Run) abierto a familias, sin cronómetro ni competencia.</li>
+<li>Una carrera formal de 5 y 10 km el domingo 3 de mayo.</li>
+<li>Un concierto gratuito para celebrar la apertura.</li>
+</ul>
+<!-- /wp:html -->
+
+<!-- wp:paragraph -->
+<p>Fue la única oportunidad de recorrer el puente a pie antes de que iniciara la circulación vehicular.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<p class="pn-sources">Fuentes: Gobierno de Quintana Roo y medios locales, abril de 2026.</p>
+<!-- /wp:html -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[Autoridades confirmaron la inauguración del Puente Nichupté a inicios de mayo de 2026 con carrera, concierto y recorrido abierto al público.]]></excerpt:encoded>
+		<wp:post_id>1015</wp:post_id>
+		<wp:post_date><![CDATA[2026-04-27 10:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-04-27 15:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-04-27 10:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-04-27 15:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[puente-nichupte-fecha-inauguracion-confirmada]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="noticias"><![CDATA[Noticias]]></category>
+		<category domain="post_tag" nicename="inauguracion"><![CDATA[inauguración]]></category>
+		<category domain="post_tag" nicename="claudia-sheinbaum"><![CDATA[Claudia Sheinbaum]]></category>
+		<category domain="post_tag" nicename="mara-lezama"><![CDATA[Mara Lezama]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_theme_image]]></wp:meta_key>
+			<wp:meta_value><![CDATA[puente-nichupte-atardecer-vertical]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_seo_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Inauguración confirmada]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_meta_description]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Autoridades confirmaron la inauguración del Puente Nichupté a inicios de mayo de 2026 con carrera, concierto y recorrido abierto al público.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_focus_keyword]]></wp:meta_key>
+			<wp:meta_value><![CDATA[inauguración puente nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Inauguración confirmada]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_metadesc]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Autoridades confirmaron la inauguración del Puente Nichupté a inicios de mayo de 2026 con carrera, concierto y recorrido abierto al público.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_focuskw]]></wp:meta_key>
+			<wp:meta_value><![CDATA[inauguración puente nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Inauguración confirmada]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_description]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Autoridades confirmaron la inauguración del Puente Nichupté a inicios de mayo de 2026 con carrera, concierto y recorrido abierto al público.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_focus_keyword]]></wp:meta_key>
+			<wp:meta_value><![CDATA[inauguración puente nichupté]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[Así fue la inauguración del Puente Nichupté: un nuevo capítulo para Cancún]]></title>
+		<link>https://puentenichupte.com/asi-fue-inauguracion-puente-nichupte/</link>
+		<pubDate>Sun, 03 May 2026 01:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[puentenichupte]]></dc:creator>
+		<guid isPermaLink="false">https://puentenichupte.com/?p=1016</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>El sábado <strong>2 de mayo de 2026</strong>, la presidenta Claudia Sheinbaum Pardo encabezó la inauguración del Puente Vehicular Nichupté en Cancún, acompañada por la gobernadora Mara Lezama Espinosa, la presidenta municipal de Benito Juárez, Ana Paty Peralta, y el titular de la SICT, Jesús Antonio Esteva Medina.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Un fin de semana de fiesta</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>La apertura se vivió como celebración ciudadana. Más de dos mil corredores y patinadores participaron en las actividades atléticas sobre la estructura, y el domingo 3 de mayo hubo carrera de 5 y 10 km y un concierto gratuito. Durante la ceremonia también se reconoció a las y los trabajadores de la construcción, que celebran su día el 3 de mayo, Día de la Santa Cruz.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Lo que significa para Cancún</h2>
+<!-- /wp:heading -->
+
+<!-- wp:html -->
+<ul>
+<li>Un tercer acceso a la Zona Hotelera, además de los dos extremos del Bulevar Kukulcán.</li>
+<li>Una ruta de evacuación adicional ante huracanes.</li>
+<li>Traslados de unos 10 minutos entre el centro y el km 13.</li>
+</ul>
+<!-- /wp:html -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Entre aplausos y críticas</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>La obra llegó con un sobrecosto importante respecto al presupuesto original y con dudas en redes sobre su estructura, que la SICT atendió explicando que los elementos señalados forman parte del diseño. Tras la ceremonia, el puente permaneció cerrado unos días para las verificaciones finales.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Siguiente paso: <a href="/puente-nichupte-abre-a-la-circulacion/">la apertura a la circulación</a>.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<p class="pn-sources">Fuentes: Presidencia de México, Ayuntamiento de Benito Juárez, Gobierno de Quintana Roo y medios nacionales, 2–3 de mayo de 2026.</p>
+<!-- /wp:html -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[El 2 de mayo de 2026 la presidenta Claudia Sheinbaum inauguró el Puente Nichupté en Cancún con la gobernadora Mara Lezama. Así fue la ceremonia y la fiesta.]]></excerpt:encoded>
+		<wp:post_id>1016</wp:post_id>
+		<wp:post_date><![CDATA[2026-05-02 20:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-05-03 01:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-05-02 20:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-05-03 01:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[asi-fue-inauguracion-puente-nichupte]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="noticias"><![CDATA[Noticias]]></category>
+		<category domain="post_tag" nicename="inauguracion"><![CDATA[inauguración]]></category>
+		<category domain="post_tag" nicename="claudia-sheinbaum"><![CDATA[Claudia Sheinbaum]]></category>
+		<category domain="post_tag" nicename="mara-lezama"><![CDATA[Mara Lezama]]></category>
+		<category domain="post_tag" nicename="ana-paty-peralta"><![CDATA[Ana Paty Peralta]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_theme_image]]></wp:meta_key>
+			<wp:meta_value><![CDATA[puente-nichupte-zona-hotelera-panoramica]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_seo_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Así fue la inauguración del Puente Nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_meta_description]]></wp:meta_key>
+			<wp:meta_value><![CDATA[El 2 de mayo de 2026 la presidenta Claudia Sheinbaum inauguró el Puente Nichupté en Cancún con la gobernadora Mara Lezama. Así fue la ceremonia y la fiesta.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_focus_keyword]]></wp:meta_key>
+			<wp:meta_value><![CDATA[inauguración puente nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Así fue la inauguración del Puente Nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_metadesc]]></wp:meta_key>
+			<wp:meta_value><![CDATA[El 2 de mayo de 2026 la presidenta Claudia Sheinbaum inauguró el Puente Nichupté en Cancún con la gobernadora Mara Lezama. Así fue la ceremonia y la fiesta.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_focuskw]]></wp:meta_key>
+			<wp:meta_value><![CDATA[inauguración puente nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Así fue la inauguración del Puente Nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_description]]></wp:meta_key>
+			<wp:meta_value><![CDATA[El 2 de mayo de 2026 la presidenta Claudia Sheinbaum inauguró el Puente Nichupté en Cancún con la gobernadora Mara Lezama. Así fue la ceremonia y la fiesta.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_focus_keyword]]></wp:meta_key>
+			<wp:meta_value><![CDATA[inauguración puente nichupté]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[Puente Nichupté abre a la circulación: los primeros autos cruzan la laguna]]></title>
+		<link>https://puentenichupte.com/puente-nichupte-abre-a-la-circulacion/</link>
+		<pubDate>Wed, 06 May 2026 17:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[puentenichupte]]></dc:creator>
+		<guid isPermaLink="false">https://puentenichupte.com/?p=1017</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>Cuatro días después de su inauguración, el Puente Nichupté abrió a la circulación el <strong>miércoles 6 de mayo de 2026 a las 6:30 horas</strong>, tras el banderazo de las autoridades estatales y municipales. Cientos de automovilistas estrenaron la nueva vialidad desde la primera hora.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Condiciones de la apertura</h2>
+<!-- /wp:heading -->
+
+<!-- wp:html -->
+<ul>
+<li>Horario inicial de 4:30 a 24:00 h, mientras se instalaba la protección de la ciclovía.</li>
+<li>Velocidad máxima de 60 km/h.</li>
+<li>Carril central reversible controlado con pórticos y señales luminosas.</li>
+</ul>
+<!-- /wp:html -->
+
+<!-- wp:paragraph -->
+<p>La gobernadora Mara Lezama pidió respetar los límites y recordó que el puente no es una vía para competir en velocidad.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Los primeros días</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Horas después de la apertura se registró el primer percance, atribuido a conductores que manejaban mientras tomaban fotografías. Las autoridades reforzaron el llamado a no detenerse sobre la estructura.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Consulta todas las reglas en nuestra <a href="/guia-puente-nichupte-horarios-carril-reversible-reglas/">guía completa</a>.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<p class="pn-sources">Fuentes: Ayuntamiento de Benito Juárez, Gobierno de Quintana Roo y medios locales, mayo de 2026.</p>
+<!-- /wp:html -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[El miércoles 6 de mayo de 2026, a las 6:30 h, el Puente Nichupté abrió a la circulación vehicular tras las verificaciones de la SICT. Esto debes saber.]]></excerpt:encoded>
+		<wp:post_id>1017</wp:post_id>
+		<wp:post_date><![CDATA[2026-05-06 12:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-05-06 17:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-05-06 12:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-05-06 17:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[puente-nichupte-abre-a-la-circulacion]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="noticias"><![CDATA[Noticias]]></category>
+		<category domain="post_tag" nicename="apertura"><![CDATA[apertura]]></category>
+		<category domain="post_tag" nicename="circulacion"><![CDATA[circulación]]></category>
+		<category domain="post_tag" nicename="sict"><![CDATA[SICT]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_theme_image]]></wp:meta_key>
+			<wp:meta_value><![CDATA[puente-nichupte-laguna-turquesa-cancun]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_seo_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Puente Nichupté abre a la circulación]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_meta_description]]></wp:meta_key>
+			<wp:meta_value><![CDATA[El miércoles 6 de mayo de 2026, a las 6:30 h, el Puente Nichupté abrió a la circulación vehicular tras las verificaciones de la SICT. Esto debes saber.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_focus_keyword]]></wp:meta_key>
+			<wp:meta_value><![CDATA[puente nichupté abre circulación]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Puente Nichupté abre a la circulación]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_metadesc]]></wp:meta_key>
+			<wp:meta_value><![CDATA[El miércoles 6 de mayo de 2026, a las 6:30 h, el Puente Nichupté abrió a la circulación vehicular tras las verificaciones de la SICT. Esto debes saber.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_focuskw]]></wp:meta_key>
+			<wp:meta_value><![CDATA[puente nichupté abre circulación]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Puente Nichupté abre a la circulación]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_description]]></wp:meta_key>
+			<wp:meta_value><![CDATA[El miércoles 6 de mayo de 2026, a las 6:30 h, el Puente Nichupté abrió a la circulación vehicular tras las verificaciones de la SICT. Esto debes saber.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_focus_keyword]]></wp:meta_key>
+			<wp:meta_value><![CDATA[puente nichupté abre circulación]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[Guía completa del Puente Nichupté: horarios, carril reversible y reglas]]></title>
+		<link>https://puentenichupte.com/guia-puente-nichupte-horarios-carril-reversible-reglas/</link>
+		<pubDate>Thu, 07 May 2026 14:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[puentenichupte]]></dc:creator>
+		<guid isPermaLink="false">https://puentenichupte.com/?p=1018</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>Si vas a cruzar el Puente Nichupté por primera vez, esta guía reúne las reglas de operación vigentes. La actualizamos conforme se publican cambios oficiales.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Horario del Puente Nichupté</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Desde el 25 de mayo de 2026 el puente opera de <strong>4:30 a 1:00 h</strong> todos los días. Los vehículos de emergencia pueden usarlo las 24 horas.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Carril reversible: cómo leer los pórticos</h2>
+<!-- /wp:heading -->
+
+<!-- wp:html -->
+<table><thead><tr><th>Horario</th><th>Sentido</th></tr></thead><tbody>
+<tr><td>4:30 – 16:00</td><td>Centro → Zona Hotelera</td></tr>
+<tr><td>16:00 – 16:30</td><td>Cambio de sentido (cerrado)</td></tr>
+<tr><td>16:30 – cierre</td><td>Zona Hotelera → Centro</td></tr>
+</tbody></table>
+<!-- /wp:html -->
+
+<!-- wp:paragraph -->
+<p>Palomita verde: carril abierto. X roja: carril cerrado para tu sentido.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Velocidad y conducta</h2>
+<!-- /wp:heading -->
+
+<!-- wp:html -->
+<ul>
+<li>Máximo 60 km/h.</li>
+<li>Prohibido detenerse a tomar fotos o videos.</li>
+<li>Usa las bahías de emergencia solo si tu vehículo falla.</li>
+</ul>
+<!-- /wp:html -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Quién puede y quién no puede cruzar</h2>
+<!-- /wp:heading -->
+
+<!-- wp:html -->
+<ul>
+<li><strong>Sí:</strong> autos, camionetas, transporte público autorizado, motos de más de 600 cc y emergencias.</li>
+<li><strong>No:</strong> carga, peatones, scooters, patines, patinetas y motos de 600 cc o menos.</li>
+</ul>
+<!-- /wp:html -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Consejos para un cruce sin contratiempos</h2>
+<!-- /wp:heading -->
+
+<!-- wp:html -->
+<ul>
+<li>Revisa el sentido del carril central antes de incorporarte.</li>
+<li>En días festivos sal con margen: los accesos pueden saturarse.</li>
+<li>Si viajas en bici, usa la ciclovía y verifica que no esté cerrada por viento.</li>
+</ul>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<p class="pn-sources">Información de los lineamientos difundidos por el Gobierno de Quintana Roo y la SICT. Ante cualquier cambio, prevalecen los avisos oficiales.</p>
+<!-- /wp:html -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[¿A qué hora abre el Puente Nichupté? Horario de 4:30 a 1:00, cómo funciona el carril reversible, velocidad máxima, vehículos prohibidos y consejos.]]></excerpt:encoded>
+		<wp:post_id>1018</wp:post_id>
+		<wp:post_date><![CDATA[2026-05-07 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-05-07 14:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-05-07 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-05-07 14:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[guia-puente-nichupte-horarios-carril-reversible-reglas]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="guias"><![CDATA[Guías]]></category>
+		<category domain="post_tag" nicename="horario"><![CDATA[horario]]></category>
+		<category domain="post_tag" nicename="carril-reversible"><![CDATA[carril reversible]]></category>
+		<category domain="post_tag" nicename="reglas"><![CDATA[reglas]]></category>
+		<category domain="post_tag" nicename="guia"><![CDATA[guía]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_theme_image]]></wp:meta_key>
+			<wp:meta_value><![CDATA[puente-nichupte-atardecer-arcos]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_seo_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Guía completa del Puente Nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_meta_description]]></wp:meta_key>
+			<wp:meta_value><![CDATA[¿A qué hora abre el Puente Nichupté? Horario de 4:30 a 1:00, cómo funciona el carril reversible, velocidad máxima, vehículos prohibidos y consejos.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_focus_keyword]]></wp:meta_key>
+			<wp:meta_value><![CDATA[horario puente nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Guía completa del Puente Nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_metadesc]]></wp:meta_key>
+			<wp:meta_value><![CDATA[¿A qué hora abre el Puente Nichupté? Horario de 4:30 a 1:00, cómo funciona el carril reversible, velocidad máxima, vehículos prohibidos y consejos.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_focuskw]]></wp:meta_key>
+			<wp:meta_value><![CDATA[horario puente nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Guía completa del Puente Nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_description]]></wp:meta_key>
+			<wp:meta_value><![CDATA[¿A qué hora abre el Puente Nichupté? Horario de 4:30 a 1:00, cómo funciona el carril reversible, velocidad máxima, vehículos prohibidos y consejos.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_focus_keyword]]></wp:meta_key>
+			<wp:meta_value><![CDATA[horario puente nichupté]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[¿Qué vehículos pueden circular por el Puente Nichupté? Motos, taxis y carga]]></title>
+		<link>https://puentenichupte.com/vehiculos-permitidos-puente-nichupte-motos-600cc/</link>
+		<pubDate>Fri, 08 May 2026 16:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[puentenichupte]]></dc:creator>
+		<guid isPermaLink="false">https://puentenichupte.com/?p=1019</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>Una de las reglas que más conversación generó tras la apertura fue la restricción a motocicletas. Aquí te explicamos qué dice el reglamento de operación.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Vehículos permitidos</h2>
+<!-- /wp:heading -->
+
+<!-- wp:html -->
+<ul>
+<li>Automóviles particulares y camionetas.</li>
+<li>Transporte público autorizado para cruzar el puente.</li>
+<li>Motocicletas de <strong>más de 600 cc</strong>.</li>
+<li>Vehículos de emergencia, las 24 horas.</li>
+</ul>
+<!-- /wp:html -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Vehículos y usuarios prohibidos</h2>
+<!-- /wp:heading -->
+
+<!-- wp:html -->
+<ul>
+<li>Vehículos de carga.</li>
+<li>Motocicletas de 600 cc o menos.</li>
+<li>Scooters, patines y patinetas.</li>
+<li>Peatones (salvo en los domingos recreativos anunciados).</li>
+</ul>
+<!-- /wp:html -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">¿Por qué la restricción a motos?</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Las autoridades argumentaron razones de seguridad: el puente está expuesto al viento de la laguna y no tiene acotamiento amplio. La medida generó inconformidad entre usuarios de motocicleta y repartidores, y también hubo inquietudes del gremio de taxistas por las condiciones de uso.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">¿Y las bicicletas?</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Sí pueden cruzar, por la ciclovía bidireccional. Lee nuestra <a href="/ciclovia-puente-nichupte-guia-ciclistas/">guía para ciclistas</a>.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<p class="pn-sources">Fuentes: reglamento de operación difundido por el Gobierno de Quintana Roo; Por Esto! y Quadratín Quintana Roo, mayo–junio de 2026.</p>
+<!-- /wp:html -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[Solo motos de más de 600 cc pueden usar el Puente Nichupté. Conoce qué vehículos están permitidos, cuáles prohibidos y por qué se tomó la medida.]]></excerpt:encoded>
+		<wp:post_id>1019</wp:post_id>
+		<wp:post_date><![CDATA[2026-05-08 11:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-05-08 16:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-05-08 11:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-05-08 16:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[vehiculos-permitidos-puente-nichupte-motos-600cc]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="guias"><![CDATA[Guías]]></category>
+		<category domain="post_tag" nicename="motocicletas"><![CDATA[motocicletas]]></category>
+		<category domain="post_tag" nicename="reglamento"><![CDATA[reglamento]]></category>
+		<category domain="post_tag" nicename="taxis"><![CDATA[taxis]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_theme_image]]></wp:meta_key>
+			<wp:meta_value><![CDATA[puente-nichupte-curva-sobre-la-laguna]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_seo_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[¿Qué vehículos pueden circular por el Puente Nichupté? Motos, taxis y carga]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_meta_description]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Solo motos de más de 600 cc pueden usar el Puente Nichupté. Conoce qué vehículos están permitidos, cuáles prohibidos y por qué se tomó la medida.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_focus_keyword]]></wp:meta_key>
+			<wp:meta_value><![CDATA[motos puente nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[¿Qué vehículos pueden circular por el Puente Nichupté? Motos, taxis y carga]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_metadesc]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Solo motos de más de 600 cc pueden usar el Puente Nichupté. Conoce qué vehículos están permitidos, cuáles prohibidos y por qué se tomó la medida.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_focuskw]]></wp:meta_key>
+			<wp:meta_value><![CDATA[motos puente nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[¿Qué vehículos pueden circular por el Puente Nichupté? Motos, taxis y carga]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_description]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Solo motos de más de 600 cc pueden usar el Puente Nichupté. Conoce qué vehículos están permitidos, cuáles prohibidos y por qué se tomó la medida.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_focus_keyword]]></wp:meta_key>
+			<wp:meta_value><![CDATA[motos puente nichupté]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[Ciclovía del Puente Nichupté: cómo cruzar la laguna en bicicleta]]></title>
+		<link>https://puentenichupte.com/ciclovia-puente-nichupte-guia-ciclistas/</link>
+		<pubDate>Tue, 26 May 2026 14:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[puentenichupte]]></dc:creator>
+		<guid isPermaLink="false">https://puentenichupte.com/?p=1020</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>El Puente Nichupté no solo es para autos. Incluye una <strong>ciclovía bidireccional</strong> separada del tránsito vehicular que permite cruzar la laguna con una de las vistas más espectaculares de Cancún.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Reglas de la ciclovía</h2>
+<!-- /wp:heading -->
+
+<!-- wp:html -->
+<ul>
+<li>Uso exclusivo para bicicletas y vehículos de asistencia eléctrica.</li>
+<li>Velocidad máxima de <strong>25 km/h</strong>.</li>
+<li>Cierre preventivo cuando el viento supera los <strong>40 km/h</strong>.</li>
+<li>Scooters, patines y patinetas no están permitidos.</li>
+</ul>
+<!-- /wp:html -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">La protección que amplió el horario</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Al abrir, el puente cerraba a medianoche porque faltaba instalar la protección física de la ciclovía. Una vez colocada, a partir del 25 de mayo de 2026, el horario general se extendió a la 1:00 h.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Consejos para ciclistas</h2>
+<!-- /wp:heading -->
+
+<!-- wp:html -->
+<ul>
+<li>Lleva agua y protector solar: son más de 8 km sin sombra.</li>
+<li>Usa luces delanteras y traseras si cruzas de noche.</li>
+<li>Revisa el pronóstico de viento antes de salir; las rachas sobre la laguna se sienten fuerte.</li>
+<li>No te detengas a mitad del carril para fotos; busca un punto seguro.</li>
+</ul>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<p class="pn-sources">Fuentes: lineamientos de operación del Gobierno de Quintana Roo, mayo de 2026.</p>
+<!-- /wp:html -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[La ciclovía del Puente Nichupté es bidireccional y protegida. Velocidad máxima de 25 km/h, cierre por viento y consejos para cruzar la laguna en bici.]]></excerpt:encoded>
+		<wp:post_id>1020</wp:post_id>
+		<wp:post_date><![CDATA[2026-05-26 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-05-26 14:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-05-26 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-05-26 14:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[ciclovia-puente-nichupte-guia-ciclistas]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="guias"><![CDATA[Guías]]></category>
+		<category domain="post_tag" nicename="ciclovia"><![CDATA[ciclovía]]></category>
+		<category domain="post_tag" nicename="bicicleta"><![CDATA[bicicleta]]></category>
+		<category domain="post_tag" nicename="movilidad-sustentable"><![CDATA[movilidad sustentable]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_theme_image]]></wp:meta_key>
+			<wp:meta_value><![CDATA[puente-nichupte-laguna-turquesa-cancun]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_seo_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Ciclovía del Puente Nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_meta_description]]></wp:meta_key>
+			<wp:meta_value><![CDATA[La ciclovía del Puente Nichupté es bidireccional y protegida. Velocidad máxima de 25 km/h, cierre por viento y consejos para cruzar la laguna en bici.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_focus_keyword]]></wp:meta_key>
+			<wp:meta_value><![CDATA[ciclovía puente nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Ciclovía del Puente Nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_metadesc]]></wp:meta_key>
+			<wp:meta_value><![CDATA[La ciclovía del Puente Nichupté es bidireccional y protegida. Velocidad máxima de 25 km/h, cierre por viento y consejos para cruzar la laguna en bici.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_focuskw]]></wp:meta_key>
+			<wp:meta_value><![CDATA[ciclovía puente nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Ciclovía del Puente Nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_description]]></wp:meta_key>
+			<wp:meta_value><![CDATA[La ciclovía del Puente Nichupté es bidireccional y protegida. Velocidad máxima de 25 km/h, cierre por viento y consejos para cruzar la laguna en bici.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_focus_keyword]]></wp:meta_key>
+			<wp:meta_value><![CDATA[ciclovía puente nichupté]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[Primer mes del Puente Nichupté: beneficios, ajustes y polémicas]]></title>
+		<link>https://puentenichupte.com/primer-mes-puente-nichupte-balance/</link>
+		<pubDate>Sat, 06 Jun 2026 15:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[puentenichupte]]></dc:creator>
+		<guid isPermaLink="false">https://puentenichupte.com/?p=1021</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>El 6 de junio de 2026 se cumplió un mes desde que el Puente Nichupté abrió a la circulación. Repasamos lo que dejó su primera etapa de operación.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Lo que funcionó</h2>
+<!-- /wp:heading -->
+
+<!-- wp:html -->
+<ul>
+<li>Trayectos de unos 10 minutos entre el centro y la Zona Hotelera en horario normal.</li>
+<li>El carril reversible, con cambio de sentido diario sin mayores contratiempos.</li>
+<li>La extensión del horario a la 1:00 h tras instalar la protección ciclista.</li>
+</ul>
+<!-- /wp:html -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Los retos</h2>
+<!-- /wp:heading -->
+
+<!-- wp:html -->
+<ul>
+<li><strong>Primer percance:</strong> ocurrió horas después de la apertura, atribuido a conductores que tomaban fotos mientras manejaban.</li>
+<li><strong>Primer embotellamiento:</strong> el 10 de mayo, Día de las Madres, la alta afluencia saturó los accesos y mostró que el tiempo de cruce puede crecer en días pico.</li>
+<li><strong>Restricción a motocicletas:</strong> la prohibición a motos de 600 cc o menos generó inconformidad.</li>
+</ul>
+<!-- /wp:html -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Rumores sobre la estructura</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Un video en redes aseguró que el puente tenía soportes adicionales por fallas. La SICT respondió que esas piezas son parte del diseño original y descartó riesgos.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Lo que viene</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>El siguiente gran paso era integrar el transporte público. Lo cubrimos en <a href="/ruta-27-mobi-puente-nichupte/">Ruta 27 MOBI</a>.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<p class="pn-sources">Fuentes: Quadratín Quintana Roo y Palco Noticias, junio de 2026.</p>
+<!-- /wp:html -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[A un mes de su apertura, el Puente Nichupté se consolidó como vía clave de Cancún. Repasamos beneficios, incidentes, el primer embotellamiento y las polémicas.]]></excerpt:encoded>
+		<wp:post_id>1021</wp:post_id>
+		<wp:post_date><![CDATA[2026-06-06 10:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-06-06 15:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-06-06 10:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-06-06 15:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[primer-mes-puente-nichupte-balance]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="movilidad-y-transporte"><![CDATA[Movilidad y transporte]]></category>
+		<category domain="post_tag" nicename="balance"><![CDATA[balance]]></category>
+		<category domain="post_tag" nicename="movilidad"><![CDATA[movilidad]]></category>
+		<category domain="post_tag" nicename="seguridad-vial"><![CDATA[seguridad vial]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_theme_image]]></wp:meta_key>
+			<wp:meta_value><![CDATA[puente-nichupte-desde-zona-hotelera]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_seo_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Primer mes del Puente Nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_meta_description]]></wp:meta_key>
+			<wp:meta_value><![CDATA[A un mes de su apertura, el Puente Nichupté se consolidó como vía clave de Cancún. Repasamos beneficios, incidentes, el primer embotellamiento y las polémicas.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_focus_keyword]]></wp:meta_key>
+			<wp:meta_value><![CDATA[puente nichupté primer mes]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Primer mes del Puente Nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_metadesc]]></wp:meta_key>
+			<wp:meta_value><![CDATA[A un mes de su apertura, el Puente Nichupté se consolidó como vía clave de Cancún. Repasamos beneficios, incidentes, el primer embotellamiento y las polémicas.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_focuskw]]></wp:meta_key>
+			<wp:meta_value><![CDATA[puente nichupté primer mes]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Primer mes del Puente Nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_description]]></wp:meta_key>
+			<wp:meta_value><![CDATA[A un mes de su apertura, el Puente Nichupté se consolidó como vía clave de Cancún. Repasamos beneficios, incidentes, el primer embotellamiento y las polémicas.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_focus_keyword]]></wp:meta_key>
+			<wp:meta_value><![CDATA[puente nichupté primer mes]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[El segundo puente sobre agua más largo de América Latina: así se compara Nichupté]]></title>
+		<link>https://puentenichupte.com/puente-nichupte-segundo-mas-largo-america-latina/</link>
+		<pubDate>Wed, 15 Jul 2026 15:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[puentenichupte]]></dc:creator>
+		<guid isPermaLink="false">https://puentenichupte.com/?p=1022</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>Con sus 11.2 kilómetros, el Puente Nichupté se ubica como el <strong>segundo puente sobre agua más largo de América Latina</strong>. ¿Cuál es el primero y cómo se compara con otros puentes mexicanos?</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Ranking regional</h2>
+<!-- /wp:heading -->
+
+<!-- wp:html -->
+<table><thead><tr><th>#</th><th>Puente</th><th>País</th><th>Longitud</th><th>Tipo</th></tr></thead><tbody>
+<tr><td>1</td><td>Río-Niterói</td><td>Brasil</td><td>13.3 km</td><td>Marítimo</td></tr>
+<tr><td>2</td><td>Nichupté</td><td>México</td><td>11.2 km</td><td>Lagunar</td></tr>
+<tr><td>3</td><td>El Zacatal</td><td>México (Campeche)</td><td>3.8 km</td><td>Lagunar</td></tr>
+<tr><td>4</td><td>La Unidad</td><td>México (Campeche)</td><td>3.2 km</td><td>Lagunar</td></tr>
+</tbody></table>
+<!-- /wp:html -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Lo que lo hace único</h2>
+<!-- /wp:heading -->
+
+<!-- wp:html -->
+<ul>
+<li>Cruza un sistema lagunar con manglar, no mar abierto, lo que exigió técnicas de bajo impacto.</li>
+<li>Tiene un arco metálico sobre el canal de navegación que se volvió ícono visual.</li>
+<li>Integra ciclovía, carril reversible inteligente y videovigilancia.</li>
+</ul>
+<!-- /wp:html -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">El más largo de México</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Con esta longitud, el Puente Nichupté supera por amplio margen a los puentes de Campeche, que hasta ahora encabezaban la lista nacional de puentes sobre laguna.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<p class="pn-sources">Fuentes: El Financiero y Eje Central, mayo de 2026.</p>
+<!-- /wp:html -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[Con 11.2 km, el Puente Nichupté es el segundo puente sobre agua más largo de América Latina, solo detrás del Río-Niterói de Brasil. Comparativa completa.]]></excerpt:encoded>
+		<wp:post_id>1022</wp:post_id>
+		<wp:post_date><![CDATA[2026-07-15 10:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-07-15 15:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-07-15 10:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-07-15 15:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[puente-nichupte-segundo-mas-largo-america-latina]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="historia-de-la-obra"><![CDATA[Historia de la obra]]></category>
+		<category domain="post_tag" nicename="record"><![CDATA[récord]]></category>
+		<category domain="post_tag" nicename="rio-niteroi"><![CDATA[Río-Niterói]]></category>
+		<category domain="post_tag" nicename="ingenieria"><![CDATA[ingeniería]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_theme_image]]></wp:meta_key>
+			<wp:meta_value><![CDATA[puente-nichupte-zona-hotelera-panoramica]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_seo_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[El segundo puente sobre agua más largo de América Latina]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_meta_description]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Con 11.2 km, el Puente Nichupté es el segundo puente sobre agua más largo de América Latina, solo detrás del Río-Niterói de Brasil. Comparativa completa.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_focus_keyword]]></wp:meta_key>
+			<wp:meta_value><![CDATA[puente más largo de américa latina]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[El segundo puente sobre agua más largo de América Latina]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_metadesc]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Con 11.2 km, el Puente Nichupté es el segundo puente sobre agua más largo de América Latina, solo detrás del Río-Niterói de Brasil. Comparativa completa.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_focuskw]]></wp:meta_key>
+			<wp:meta_value><![CDATA[puente más largo de américa latina]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[El segundo puente sobre agua más largo de América Latina]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_description]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Con 11.2 km, el Puente Nichupté es el segundo puente sobre agua más largo de América Latina, solo detrás del Río-Niterói de Brasil. Comparativa completa.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_focus_keyword]]></wp:meta_key>
+			<wp:meta_value><![CDATA[puente más largo de américa latina]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[Domingo recreativo en el Puente Nichupté: caminar la laguna en familia]]></title>
+		<link>https://puentenichupte.com/domingo-recreativo-puente-nichupte/</link>
+		<pubDate>Wed, 12 Aug 2026 15:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[puentenichupte]]></dc:creator>
+		<guid isPermaLink="false">https://puentenichupte.com/?p=1023</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>En operación normal, el Puente Nichupté no admite peatones. Sin embargo, desde su apertura las autoridades anunciaron un esquema de <strong>domingo recreativo</strong>: un domingo al mes el puente se cierra al tránsito vehicular para que las familias puedan recorrerlo a pie, en bici o en patines, con vigilancia del C5.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Cómo enterarte de la fecha</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Las fechas se anuncian en las redes oficiales del Gobierno de Quintana Roo y del Ayuntamiento de Benito Juárez. También las compartimos en este sitio cuando se confirman.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Qué llevar</h2>
+<!-- /wp:heading -->
+
+<!-- wp:html -->
+<ul>
+<li>Agua, gorra y protector solar: no hay sombra sobre la laguna.</li>
+<li>Calzado cómodo; el recorrido completo de ida y vuelta supera los 17 km.</li>
+<li>Cámara: es la única oportunidad de fotografiar el arco y la laguna con calma.</li>
+</ul>
+<!-- /wp:html -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Recomendaciones</h2>
+<!-- /wp:heading -->
+
+<!-- wp:html -->
+<ul>
+<li>Llega temprano, antes del calor fuerte.</li>
+<li>Planea tu regreso: si cruzas completo, quizá prefieras volver en transporte.</li>
+<li>Respeta las indicaciones del personal y no subas a barandales.</li>
+</ul>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<p class="pn-sources">Fuente: lineamientos de operación anunciados por el Gobierno de Quintana Roo en mayo de 2026. Verifica cada convocatoria en canales oficiales.</p>
+<!-- /wp:html -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[Las autoridades anunciaron que un domingo al mes el Puente Nichupté cerraría al tráfico para uso peatonal y familiar. Qué saber y cómo prepararte.]]></excerpt:encoded>
+		<wp:post_id>1023</wp:post_id>
+		<wp:post_date><![CDATA[2026-08-12 10:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-08-12 15:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-08-12 10:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-08-12 15:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[domingo-recreativo-puente-nichupte]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="turismo"><![CDATA[Turismo]]></category>
+		<category domain="post_tag" nicename="domingo-recreativo"><![CDATA[domingo recreativo]]></category>
+		<category domain="post_tag" nicename="familia"><![CDATA[familia]]></category>
+		<category domain="post_tag" nicename="actividades"><![CDATA[actividades]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_theme_image]]></wp:meta_key>
+			<wp:meta_value><![CDATA[puente-nichupte-atardecer-vertical]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_seo_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Domingo recreativo en el Puente Nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_meta_description]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Las autoridades anunciaron que un domingo al mes el Puente Nichupté cerraría al tráfico para uso peatonal y familiar. Qué saber y cómo prepararte.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_focus_keyword]]></wp:meta_key>
+			<wp:meta_value><![CDATA[caminar puente nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Domingo recreativo en el Puente Nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_metadesc]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Las autoridades anunciaron que un domingo al mes el Puente Nichupté cerraría al tráfico para uso peatonal y familiar. Qué saber y cómo prepararte.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_focuskw]]></wp:meta_key>
+			<wp:meta_value><![CDATA[caminar puente nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Domingo recreativo en el Puente Nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_description]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Las autoridades anunciaron que un domingo al mes el Puente Nichupté cerraría al tráfico para uso peatonal y familiar. Qué saber y cómo prepararte.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_focus_keyword]]></wp:meta_key>
+			<wp:meta_value><![CDATA[caminar puente nichupté]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[Ruta 27 MOBI: el primer autobús que cruza el Puente Nichupté]]></title>
+		<link>https://puentenichupte.com/ruta-27-mobi-puente-nichupte/</link>
+		<pubDate>Thu, 03 Sep 2026 14:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[puentenichupte]]></dc:creator>
+		<guid isPermaLink="false">https://puentenichupte.com/?p=1024</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>El <strong>2 de septiembre de 2026</strong> comenzó a operar la Ruta 27 del sistema MOBI, la primera línea de transporte público que cruza el Puente Nichupté.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Recorrido</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Inicia en Cielo Nuevo y recorre Arco Norte y las avenidas Lak'in, López Portillo, Nichupté y Kabah antes de subir al puente y entrar al Bulevar Kukulcán. Su trazo de 64.9 km conecta 155 colonias y puede reducir hasta 50 minutos el viaje a la Zona Hotelera.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Horario y unidades</h2>
+<!-- /wp:heading -->
+
+<!-- wp:html -->
+<ul>
+<li>Servicio de 5:30 a 2:00 h.</li>
+<li>Arrancó con 16 autobuses con capacidad de 80 pasajeros.</li>
+<li>Aire acondicionado, wifi, puertos USB, GPS y cámaras enlazadas al C5.</li>
+<li>Accesibilidad universal: piso bajo, rampa, guía podotáctil y señalética en braille.</li>
+</ul>
+<!-- /wp:html -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Tarifas</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>El servicio fue gratuito hasta el 13 de septiembre. Después, estudiantes y adultos mayores pagan tarifa social de 10 pesos y las personas con discapacidad viajan gratis. El pago es electrónico con la app MOBI.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>¿Vienes de otra zona? Revisa la <a href="/ruta-villas-del-mar-3-puente-nichupte/">ruta Villas del Mar 3–Puente Nichupté</a>.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<p class="pn-sources">Fuente: Ruptura 360 con información del Gobierno de Quintana Roo, septiembre de 2026.</p>
+<!-- /wp:html -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[Desde el 2 de septiembre de 2026 la Ruta 27 de MOBI cruza el Puente Nichupté de Cielo Nuevo a la Zona Hotelera. Recorrido, horario y tarifas.]]></excerpt:encoded>
+		<wp:post_id>1024</wp:post_id>
+		<wp:post_date><![CDATA[2026-09-03 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-09-03 14:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-09-03 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-09-03 14:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[ruta-27-mobi-puente-nichupte]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="movilidad-y-transporte"><![CDATA[Movilidad y transporte]]></category>
+		<category domain="post_tag" nicename="mobi"><![CDATA[MOBI]]></category>
+		<category domain="post_tag" nicename="ruta-27"><![CDATA[Ruta 27]]></category>
+		<category domain="post_tag" nicename="transporte-publico"><![CDATA[transporte público]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_theme_image]]></wp:meta_key>
+			<wp:meta_value><![CDATA[puente-nichupte-curva-sobre-la-laguna]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_seo_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Ruta 27 MOBI: el primer autobús que cruza el Puente Nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_meta_description]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Desde el 2 de septiembre de 2026 la Ruta 27 de MOBI cruza el Puente Nichupté de Cielo Nuevo a la Zona Hotelera. Recorrido, horario y tarifas.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_focus_keyword]]></wp:meta_key>
+			<wp:meta_value><![CDATA[ruta 27 puente nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Ruta 27 MOBI: el primer autobús que cruza el Puente Nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_metadesc]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Desde el 2 de septiembre de 2026 la Ruta 27 de MOBI cruza el Puente Nichupté de Cielo Nuevo a la Zona Hotelera. Recorrido, horario y tarifas.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_focuskw]]></wp:meta_key>
+			<wp:meta_value><![CDATA[ruta 27 puente nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Ruta 27 MOBI: el primer autobús que cruza el Puente Nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_description]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Desde el 2 de septiembre de 2026 la Ruta 27 de MOBI cruza el Puente Nichupté de Cielo Nuevo a la Zona Hotelera. Recorrido, horario y tarifas.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_focus_keyword]]></wp:meta_key>
+			<wp:meta_value><![CDATA[ruta 27 puente nichupté]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[El legado ambiental del Puente Nichupté: manglar, pastos marinos y fauna]]></title>
+		<link>https://puentenichupte.com/legado-ambiental-puente-nichupte-manglar-fauna/</link>
+		<pubDate>Wed, 14 Oct 2026 15:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[puentenichupte]]></dc:creator>
+		<guid isPermaLink="false">https://puentenichupte.com/?p=1025</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>Con el puente ya en operación, la conversación sobre su impacto ambiental cambió: ahora se trata de dar seguimiento a los compromisos asumidos durante la construcción.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Lo comprometido</h2>
+<!-- /wp:heading -->
+
+<!-- wp:html -->
+<ul>
+<li>Restauración de 306 hectáreas de manglar.</li>
+<li>Rehabilitación de 118 hectáreas de pastos marinos.</li>
+<li>Rescate de flora nativa y reubicación de fauna.</li>
+<li>Monitoreo de la calidad del agua en el sistema lagunar.</li>
+</ul>
+<!-- /wp:html -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Una construcción de bajo impacto</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>El sistema top down permitió levantar el tramo terrestre sin abrir caminos sobre el manglar, y el trazo se diseñó para librar el área natural protegida de Manglares de Nichupté. Sobre la laguna, la estructura elevada mantiene la circulación del agua bajo el puente.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Qué conviene vigilar</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>La restauración de manglar tarda años en consolidarse. Organizaciones ambientales y ciudadanos han pedido transparencia en los reportes de monitoreo. Para quienes visitan la laguna, la mejor contribución es sencilla: no tirar basura desde vehículos o lanchas y respetar las zonas de manglar.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<p class="pn-sources">Fuentes: SICT, Agencia de Proyectos Estratégicos de Quintana Roo y Proyectos México.</p>
+<!-- /wp:html -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[Del top down a la restauración de 306 ha de manglar: así quedó el compromiso ambiental del Puente Nichupté tras su apertura y lo que falta por vigilar.]]></excerpt:encoded>
+		<wp:post_id>1025</wp:post_id>
+		<wp:post_date><![CDATA[2026-10-14 10:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-10-14 15:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-10-14 10:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-10-14 15:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[legado-ambiental-puente-nichupte-manglar-fauna]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="medio-ambiente"><![CDATA[Medio ambiente]]></category>
+		<category domain="post_tag" nicename="manglar"><![CDATA[manglar]]></category>
+		<category domain="post_tag" nicename="pastos-marinos"><![CDATA[pastos marinos]]></category>
+		<category domain="post_tag" nicename="fauna"><![CDATA[fauna]]></category>
+		<category domain="post_tag" nicename="sustentabilidad"><![CDATA[sustentabilidad]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_theme_image]]></wp:meta_key>
+			<wp:meta_value><![CDATA[puente-nichupte-arco-manglar-vertical]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_seo_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[El legado ambiental del Puente Nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_meta_description]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Del top down a la restauración de 306 ha de manglar: así quedó el compromiso ambiental del Puente Nichupté tras su apertura y lo que falta por vigilar.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_focus_keyword]]></wp:meta_key>
+			<wp:meta_value><![CDATA[impacto ambiental puente nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[El legado ambiental del Puente Nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_metadesc]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Del top down a la restauración de 306 ha de manglar: así quedó el compromiso ambiental del Puente Nichupté tras su apertura y lo que falta por vigilar.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_focuskw]]></wp:meta_key>
+			<wp:meta_value><![CDATA[impacto ambiental puente nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[El legado ambiental del Puente Nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_description]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Del top down a la restauración de 306 ha de manglar: así quedó el compromiso ambiental del Puente Nichupté tras su apertura y lo que falta por vigilar.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_focus_keyword]]></wp:meta_key>
+			<wp:meta_value><![CDATA[impacto ambiental puente nichupté]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[Nueva ruta Villas del Mar 3–Puente Nichupté: horario, recorrido y tarifas]]></title>
+		<link>https://puentenichupte.com/ruta-villas-del-mar-3-puente-nichupte/</link>
+		<pubDate>Tue, 03 Nov 2026 14:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[puentenichupte]]></dc:creator>
+		<guid isPermaLink="false">https://puentenichupte.com/?p=1026</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>El <strong>2 de noviembre de 2026</strong> arrancó la segunda ruta de transporte que utiliza el Puente Nichupté: Villas del Mar 3–Puente Nichupté. La primera semana fue gratuita.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Recorrido</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>La ruta inicia y termina en la avenida Kabah, en Villas del Mar 3. Cruza el puente y recorre el Bulevar Kukulcán hasta el retorno cerca de Punta Nizuc, en el km 20. El circuito completo mide 62.72 km.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Horario</h2>
+<!-- /wp:heading -->
+
+<!-- wp:html -->
+<ul>
+<li>Todos los días de 4:00 a 2:15 h.</li>
+<li>Una unidad cada 12 minutos.</li>
+<li>Última salida desde el área del km 20: 1:00 h.</li>
+</ul>
+<!-- /wp:html -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Tarifas</h2>
+<!-- /wp:heading -->
+
+<!-- wp:html -->
+<table><thead><tr><th>Usuario</th><th>Primer viaje</th><th>Segundo transbordo</th><th>Tercer y cuarto</th></tr></thead><tbody>
+<tr><td>General</td><td>$18.00</td><td>$7.50</td><td>Gratis</td></tr>
+<tr><td>Social (estudiantes, adultos mayores)</td><td>$10.00</td><td>$5.00</td><td>Gratis</td></tr>
+<tr><td>Personas con discapacidad</td><td>Gratis</td><td>Gratis</td><td>Gratis</td></tr>
+</tbody></table>
+<!-- /wp:html -->
+
+<!-- wp:paragraph -->
+<p>Los transbordos aplican hasta cuatro viajes en tres horas con el mismo medio de pago electrónico. Las tarjetas bancarias sirven para pasaje sencillo, pero no para transbordos; la app MOBI genera un boleto QR recargable.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<p class="pn-sources">Fuente: Ruptura 360 con información del Gobierno de Quintana Roo, noviembre de 2026.</p>
+<!-- /wp:html -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[Desde el 2 de noviembre de 2026, la ruta Villas del Mar 3–Puente Nichupté va de la avenida Kabah a Punta Nizuc cada 12 minutos. Horario y tarifas.]]></excerpt:encoded>
+		<wp:post_id>1026</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-03 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-03 14:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-11-03 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-11-03 14:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[ruta-villas-del-mar-3-puente-nichupte]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="movilidad-y-transporte"><![CDATA[Movilidad y transporte]]></category>
+		<category domain="post_tag" nicename="mobi"><![CDATA[MOBI]]></category>
+		<category domain="post_tag" nicename="transporte-publico"><![CDATA[transporte público]]></category>
+		<category domain="post_tag" nicename="tarifas"><![CDATA[tarifas]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_theme_image]]></wp:meta_key>
+			<wp:meta_value><![CDATA[puente-nichupte-desde-zona-hotelera]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_seo_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Nueva ruta Villas del Mar 3–Puente Nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_meta_description]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Desde el 2 de noviembre de 2026, la ruta Villas del Mar 3–Puente Nichupté va de la avenida Kabah a Punta Nizuc cada 12 minutos. Horario y tarifas.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_focus_keyword]]></wp:meta_key>
+			<wp:meta_value><![CDATA[ruta villas del mar 3 puente nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Nueva ruta Villas del Mar 3–Puente Nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_metadesc]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Desde el 2 de noviembre de 2026, la ruta Villas del Mar 3–Puente Nichupté va de la avenida Kabah a Punta Nizuc cada 12 minutos. Horario y tarifas.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_focuskw]]></wp:meta_key>
+			<wp:meta_value><![CDATA[ruta villas del mar 3 puente nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Nueva ruta Villas del Mar 3–Puente Nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_description]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Desde el 2 de noviembre de 2026, la ruta Villas del Mar 3–Puente Nichupté va de la avenida Kabah a Punta Nizuc cada 12 minutos. Horario y tarifas.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_focus_keyword]]></wp:meta_key>
+			<wp:meta_value><![CDATA[ruta villas del mar 3 puente nichupté]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[Los mejores lugares para fotografiar el Puente Nichupté (sin arriesgarte)]]></title>
+		<link>https://puentenichupte.com/mejores-lugares-fotografiar-puente-nichupte/</link>
+		<pubDate>Fri, 20 Nov 2026 15:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[puentenichupte]]></dc:creator>
+		<guid isPermaLink="false">https://puentenichupte.com/?p=1027</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>El Puente Nichupté se volvió protagonista de las fotos de Cancún. Pero detenerse sobre la estructura está prohibido y es peligroso. Estas son alternativas seguras para lograr la mejor imagen.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">1. Desde la Zona Hotelera, al atardecer</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>El sol se oculta del lado de la ciudad, así que desde la orilla de la laguna en la Zona Hotelera obtienes el puente a contraluz con cielos naranjas y rosas. Restaurantes y hoteles con vista a la laguna entre los km 9 y 14 son excelentes puntos.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">2. Desde la laguna, en lancha o kayak</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Los tours por la laguna permiten fotografiar el arco metálico desde abajo y los pilotes reflejados en el agua. Contrata siempre operadores autorizados.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">3. En un domingo recreativo</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Cuando el puente se abre a peatones, puedes caminar hasta el arco y fotografiar con calma. Es la única forma segura de hacer fotos desde la estructura.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">4. Con dron</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Las vistas aéreas son espectaculares, pero en Cancún hay restricciones por la cercanía del aeropuerto y por la operación del puente. Revisa la normativa de la Agencia Federal de Aviación Civil y evita volar sobre vehículos en movimiento.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Tips de fotografía</h2>
+<!-- /wp:heading -->
+
+<!-- wp:html -->
+<ul>
+<li>Hora dorada: los últimos 40 minutos antes del ocaso.</li>
+<li>Gran angular para mostrar la curva sobre la laguna; teleobjetivo para comprimir el arco con los hoteles al fondo.</li>
+<li>Comparte tus fotos con nosotros desde la página de contacto: damos crédito al autor.</li>
+</ul>
+<!-- /wp:html -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[Dónde tomar las mejores fotos del Puente Nichupté: miradores en la Zona Hotelera, atardecer sobre la laguna, tours en lancha y reglas para volar drones.]]></excerpt:encoded>
+		<wp:post_id>1027</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-20 10:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-20 15:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-11-20 10:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-11-20 15:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[mejores-lugares-fotografiar-puente-nichupte]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="turismo"><![CDATA[Turismo]]></category>
+		<category domain="post_tag" nicename="fotografia"><![CDATA[fotografía]]></category>
+		<category domain="post_tag" nicename="atardecer"><![CDATA[atardecer]]></category>
+		<category domain="post_tag" nicename="drones"><![CDATA[drones]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_theme_image]]></wp:meta_key>
+			<wp:meta_value><![CDATA[puente-nichupte-atardecer-arcos]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_seo_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Los mejores lugares para fotografiar el Puente Nichupté (sin arriesgarte)]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_meta_description]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Dónde tomar las mejores fotos del Puente Nichupté: miradores en la Zona Hotelera, atardecer sobre la laguna, tours en lancha y reglas para volar drones.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_focus_keyword]]></wp:meta_key>
+			<wp:meta_value><![CDATA[fotos puente nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Los mejores lugares para fotografiar el Puente Nichupté (sin arriesgarte)]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_metadesc]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Dónde tomar las mejores fotos del Puente Nichupté: miradores en la Zona Hotelera, atardecer sobre la laguna, tours en lancha y reglas para volar drones.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_focuskw]]></wp:meta_key>
+			<wp:meta_value><![CDATA[fotos puente nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Los mejores lugares para fotografiar el Puente Nichupté (sin arriesgarte)]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_description]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Dónde tomar las mejores fotos del Puente Nichupté: miradores en la Zona Hotelera, atardecer sobre la laguna, tours en lancha y reglas para volar drones.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_focus_keyword]]></wp:meta_key>
+			<wp:meta_value><![CDATA[fotos puente nichupté]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+	<item>
+		<title><![CDATA[Qué hacer cerca del Puente Nichupté: planes en ambos extremos]]></title>
+		<link>https://puentenichupte.com/que-hacer-cerca-puente-nichupte-cancun/</link>
+		<pubDate>Tue, 01 Dec 2026 14:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[puentenichupte]]></dc:creator>
+		<guid isPermaLink="false">https://puentenichupte.com/?p=1028</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>El Puente Nichupté acercó dos mundos: la ciudad y la Zona Hotelera. Ahora es más fácil combinar planes de ambos lados en un mismo día. Te proponemos una ruta por cada extremo.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Lado Zona Hotelera (km 13)</h2>
+<!-- /wp:heading -->
+
+<!-- wp:html -->
+<ul>
+<li><strong>Plaza Kukulcán:</strong> justo donde desemboca el puente; tiendas, restaurantes y cine.</li>
+<li><strong>Museo Maya de Cancún y zona arqueológica San Miguelito</strong> (km 16.5): arqueología maya a pocos minutos.</li>
+<li><strong>Playa Delfines</strong> (km 18): playa pública con el letrero de Cancún y vista abierta al Caribe.</li>
+<li><strong>Atardecer en la laguna:</strong> restaurantes con vista al puente entre los km 9 y 14.</li>
+</ul>
+<!-- /wp:html -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Lado ciudad (Distribuidor Kabah)</h2>
+<!-- /wp:heading -->
+
+<!-- wp:html -->
+<ul>
+<li><strong>Malecón Tajamar:</strong> andador junto a la laguna, ideal para caminar o correr.</li>
+<li><strong>Mercado 28:</strong> artesanías y comida tradicional.</li>
+<li><strong>Parque de las Palapas:</strong> antojitos y ambiente local por la noche.</li>
+</ul>
+<!-- /wp:html -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Itinerario sugerido de un día</h2>
+<!-- /wp:heading -->
+
+<!-- wp:html -->
+<ol>
+<li>Mañana en Playa Delfines.</li>
+<li>Comida y visita al Museo Maya.</li>
+<li>Cruce del puente al atardecer (en auto o en la ruta de transporte).</li>
+<li>Cena en el Parque de las Palapas.</li>
+</ol>
+<!-- /wp:html -->
+
+<!-- wp:html -->
+<div class="pn-box"><p><strong>¿Tienes un negocio cerca del puente?</strong> Aparece en nuestro directorio y en esta guía. <a href="/anunciate/">Conoce cómo anunciarte</a>.</p></div>
+<!-- /wp:html -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[Planes cerca de los dos extremos del Puente Nichupté: Plaza Kukulcán, Museo Maya, Playa Delfines, Malecón Tajamar, Mercado 28 y más en Cancún.]]></excerpt:encoded>
+		<wp:post_id>1028</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-01 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-01 14:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-01 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-01 14:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[que-hacer-cerca-puente-nichupte-cancun]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="turismo"><![CDATA[Turismo]]></category>
+		<category domain="post_tag" nicename="que-hacer-en-cancun"><![CDATA[qué hacer en Cancún]]></category>
+		<category domain="post_tag" nicename="zona-hotelera"><![CDATA[Zona Hotelera]]></category>
+		<category domain="post_tag" nicename="plaza-kukulcan"><![CDATA[Plaza Kukulcán]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_theme_image]]></wp:meta_key>
+			<wp:meta_value><![CDATA[puente-nichupte-zona-hotelera-panoramica]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_seo_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Qué hacer cerca del Puente Nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_meta_description]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Planes cerca de los dos extremos del Puente Nichupté: Plaza Kukulcán, Museo Maya, Playa Delfines, Malecón Tajamar, Mercado 28 y más en Cancún.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_pn_focus_keyword]]></wp:meta_key>
+			<wp:meta_value><![CDATA[qué hacer en cancún cerca del puente nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Qué hacer cerca del Puente Nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_metadesc]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Planes cerca de los dos extremos del Puente Nichupté: Plaza Kukulcán, Museo Maya, Playa Delfines, Malecón Tajamar, Mercado 28 y más en Cancún.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_yoast_wpseo_focuskw]]></wp:meta_key>
+			<wp:meta_value><![CDATA[qué hacer en cancún cerca del puente nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_title]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Qué hacer cerca del Puente Nichupté]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_description]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Planes cerca de los dos extremos del Puente Nichupté: Plaza Kukulcán, Museo Maya, Playa Delfines, Malecón Tajamar, Mercado 28 y más en Cancún.]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[rank_math_focus_keyword]]></wp:meta_key>
+			<wp:meta_value><![CDATA[qué hacer en cancún cerca del puente nichupté]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+</channel>
+</rss>
