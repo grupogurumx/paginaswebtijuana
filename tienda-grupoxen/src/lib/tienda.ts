@@ -7,12 +7,24 @@ import 'server-only';
 
 import { cache as cacheConfig, slides as slidesConfig } from '@/config/tienda';
 import { normalizarLista, normalizarProducto, type Producto } from '@/lib/catalogo';
-import { categoriasDemo, productosDemo } from '@/lib/datos-demo';
+import {
+  categoriasInstantanea,
+  marcasInstantanea,
+  productosInstantanea,
+  tomadoEl,
+} from '@/lib/catalogo-instantanea';
 import * as api from '@/lib/syscom';
 import { pesosPorDolar } from '@/lib/tipo-cambio';
 
+/**
+ * Sin credenciales del proveedor la tienda publica la instantánea del
+ * catálogo: productos, fotos y precios reales tomados el día que se generó.
+ */
 export const modoDemo =
   !api.hayCredenciales() || process.env.MODO_DEMO === 'true';
+
+/** Fecha de la instantánea que se está publicando, cuando aplica. */
+export const catalogoTomadoEl = tomadoEl;
 
 export type Listado = {
   productos: Producto[];
@@ -31,6 +43,26 @@ export type OpcionesListado = {
   soloConStock?: boolean;
 };
 
+/**
+ * Los slides y los enlaces usan los nombres de categoría en forma de dirección
+ * (videovigilancia). Cuando la tienda consulta el API en vivo hay que
+ * traducirlos a los identificadores numéricos del proveedor.
+ */
+const CATEGORIAS_API: Record<string, string> = {
+  videovigilancia: '22',
+  'redes-e-it': '30',
+  'control-de-acceso': '32',
+  energia: '26',
+};
+
+function categoriaParaApi(id: string | undefined): string | undefined {
+  if (!id) return id;
+  return id
+    .split(',')
+    .map((parte) => CATEGORIAS_API[parte] ?? parte)
+    .join(',');
+}
+
 const ORDENES: Record<string, string> = {
   relevancia: 'relevancia',
   'precio-asc': 'precio:asc',
@@ -47,7 +79,7 @@ export async function listarProductos(opciones: OpcionesListado = {}): Promise<L
     : await pesosPorDolar();
 
   if (modoDemo) {
-    let lista = productosDemo;
+    let lista = productosInstantanea;
     if (opciones.categoria) {
       const ids = opciones.categoria.split(',');
       lista = lista.filter((p) =>
@@ -77,7 +109,7 @@ export async function listarProductos(opciones: OpcionesListado = {}): Promise<L
 
   const respuesta = await api.buscarProductos(
     {
-      categoria: opciones.categoria,
+      categoria: categoriaParaApi(opciones.categoria),
       marca: opciones.marca,
       busqueda: opciones.busqueda,
       orden: ORDENES[opciones.orden ?? 'relevancia'] ?? 'relevancia',
@@ -121,7 +153,7 @@ export async function buscar(texto: string, porPagina = 24): Promise<Listado> {
 
 export async function obtenerProducto(id: string): Promise<Producto | null> {
   if (modoDemo) {
-    const p = productosDemo.find((x) => String(x.producto_id) === id);
+    const p = productosInstantanea.find((x) => String(x.producto_id) === id);
     return p ? normalizarProducto(p, 18.5) : null;
   }
   try {
@@ -161,7 +193,7 @@ export async function existenciaEnVivo(
 }
 
 export async function categoriasPrincipales() {
-  if (modoDemo) return categoriasDemo;
+  if (modoDemo) return categoriasInstantanea;
   try {
     const categorias = await api.listarCategorias({
       revalidar: 60 * 60 * 24,
@@ -174,7 +206,7 @@ export async function categoriasPrincipales() {
 }
 
 export async function marcas() {
-  if (modoDemo) return [{ nombre: 'HIKVISION' }, { nombre: 'UBIQUITI' }];
+  if (modoDemo) return marcasInstantanea;
   try {
     const lista = await api.listarMarcas({ revalidar: 60 * 60 * 24, tags: ['marcas'] });
     return Array.isArray(lista) ? lista : [];

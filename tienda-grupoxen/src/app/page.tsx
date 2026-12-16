@@ -5,7 +5,7 @@ import { Buscador } from '@/components/buscador';
 import { Carrusel } from '@/components/carrusel';
 import { RejillaProductos } from '@/components/rejilla-productos';
 import { portada } from '@/config/tienda';
-import { listarProductos, modoDemo, slidesPortada } from '@/lib/tienda';
+import { catalogoTomadoEl, listarProductos, modoDemo, slidesPortada } from '@/lib/tienda';
 
 export const revalidate = 1800;
 
@@ -19,15 +19,15 @@ export default async function Inicio() {
       porPagina: 8,
       soloConStock: true,
     }),
-    listarProductos({ categoria: '22', porPagina: 8, soloConStock: true }),
+    listarProductos({ categoria: 'videovigilancia', porPagina: 8, soloConStock: true }),
   ]);
 
   return (
     <>
       {modoDemo && (
         <div className="bg-amber-50 py-2 text-center text-xs text-amber-900">
-          Modo demostración: catálogo de muestra. Configura las credenciales del
-          proveedor para ver el catálogo real.
+          Catálogo y existencias al {catalogoTomadoEl}. Confirmamos disponibilidad al
+          momento de tu pedido.
         </div>
       )}
 

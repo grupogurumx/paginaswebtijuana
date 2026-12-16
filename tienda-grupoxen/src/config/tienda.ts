@@ -74,12 +74,12 @@ export const envio = {
  * proveedor —HIKVISION entre ellos— tengan un lugar destacado en la portada.
  */
 export const portada = {
-  marcasDestacadas: ['hikvision', 'ubiquiti', 'epcom', 'tp-link', 'ruijie'],
+  marcasDestacadas: ['hikvision', 'ubiquiti', 'zkteco', 'tp-link', 'ruijie'],
   categoriasDestacadas: [
-    { id: '22', nombre: 'Videovigilancia' },
-    { id: '30', nombre: 'Redes y Telecomunicaciones' },
-    { id: '32', nombre: 'Control de Acceso' },
-    { id: '26', nombre: 'Energía' },
+    { id: 'videovigilancia', nombre: 'Videovigilancia' },
+    { id: 'redes-e-it', nombre: 'Redes e IT' },
+    { id: 'control-de-acceso', nombre: 'Control de acceso' },
+    { id: 'enlaces-ptp-y-ptmp', nombre: 'Enlaces inalámbricos' },
   ],
 } as const;
 
@@ -111,39 +111,39 @@ export const slides: Slide[] = [
     enlace: '/catalogo?marca=hikvision',
     textoEnlace: 'Ver cámaras',
     marca: 'hikvision',
-    categoria: '22',
+    categoria: 'videovigilancia',
   },
   {
     etiqueta: 'Redes',
     titulo: 'Enlaces y Wi-Fi para cualquier proyecto',
     texto: 'Antenas, switches y puntos de acceso de las marcas que ya conoces.',
-    enlace: '/categoria/30',
+    enlace: '/categoria/redes-e-it',
     textoEnlace: 'Ver redes',
-    categoria: '30',
+    categoria: 'redes-e-it',
   },
   {
     etiqueta: 'Control de acceso',
     titulo: 'Controla quién entra y a qué hora',
     texto: 'Lectores biométricos, cerraduras y torniquetes listos para instalar.',
-    enlace: '/categoria/32',
+    enlace: '/categoria/control-de-acceso',
     textoEnlace: 'Ver control de acceso',
-    categoria: '32',
+    categoria: 'control-de-acceso',
   },
   {
-    etiqueta: 'Energía',
-    titulo: 'Respaldo que mantiene todo encendido',
-    texto: 'Nobreaks, baterías y paneles solares para que tu instalación no se caiga.',
-    enlace: '/categoria/26',
-    textoEnlace: 'Ver energía',
-    categoria: '26',
+    etiqueta: 'Enlaces inalámbricos',
+    titulo: 'Conecta dos puntos sin obra civil',
+    texto: 'Antenas y radios punto a punto de 5 y 60 GHz, de 300 Mbps a 6 Gbps.',
+    enlace: '/categoria/enlaces-ptp-y-ptmp',
+    textoEnlace: 'Ver enlaces',
+    categoria: 'enlaces-ptp-y-ptmp',
   },
   {
     etiqueta: 'Facturamos y enviamos',
     titulo: 'Más de 40 mil productos en un solo lugar',
-    texto: 'Precios en pesos con IVA incluido y existencias actualizadas todo el día.',
+    texto: 'Precios en pesos con IVA incluido y facturación el mismo día.',
     enlace: '/catalogo',
     textoEnlace: 'Ver catálogo completo',
-    categoria: '22',
+    categoria: 'videovigilancia',
   },
 ];
 
