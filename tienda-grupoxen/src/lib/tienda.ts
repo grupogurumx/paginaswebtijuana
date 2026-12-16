@@ -5,7 +5,7 @@
 
 import 'server-only';
 
-import { cache as cacheConfig } from '@/config/tienda';
+import { cache as cacheConfig, slides as slidesConfig } from '@/config/tienda';
 import { normalizarLista, normalizarProducto, type Producto } from '@/lib/catalogo';
 import { categoriasDemo, productosDemo } from '@/lib/datos-demo';
 import * as api from '@/lib/syscom';
@@ -181,4 +181,111 @@ export async function marcas() {
   } catch {
     return [];
   }
+}
+
+export type SlidePortada = {
+  titulo: string;
+  texto?: string;
+  etiqueta?: string;
+  enlace: string;
+  textoEnlace: string;
+  imagen: string | null;
+  /** Producto del que salió la foto, para dar crédito en el slide. */
+  producto?: { id: string; titulo: string; marca: string };
+};
+
+/**
+ * Resuelve los slides de la portada: a cada uno le busca su foto en el
+ * catálogo, por ID de producto o tomando el primero de su categoría o marca.
+ */
+export async function slidesPortada(): Promise<SlidePortada[]> {
+  const configurados = slidesConfig.slice(0, 5);
+
+  const resueltos = await Promise.all(
+    configurados.map(async (slide): Promise<SlidePortada> => {
+      const base = {
+        titulo: slide.titulo,
+        texto: slide.texto,
+        etiqueta: slide.etiqueta,
+        enlace: slide.enlace,
+        textoEnlace: slide.textoEnlace ?? 'Ver más',
+      };
+
+      if (slide.imagen) return { ...base, imagen: slide.imagen };
+
+      if (slide.productoId) {
+        const producto = await obtenerProducto(slide.productoId);
+        if (producto?.imagen) {
+          return {
+            ...base,
+            imagen: producto.imagen,
+            producto: {
+              id: producto.id,
+              titulo: producto.titulo,
+              marca: producto.marca,
+            },
+          };
+        }
+      }
+
+      if (slide.categoria || slide.marca) {
+        const listado = await listarProductos({
+          categoria: slide.categoria,
+          marca: slide.marca,
+          porPagina: 5,
+          soloConStock: true,
+        });
+        const conFoto = listado.productos.find((p) => p.imagen);
+        if (conFoto?.imagen) {
+          return {
+            ...base,
+            imagen: conFoto.imagen,
+            producto: { id: conFoto.id, titulo: conFoto.titulo, marca: conFoto.marca },
+          };
+        }
+      }
+
+      return { ...base, imagen: null };
+    }),
+  );
+
+  return resueltos;
+}
+
+/** Todas las categorías del catálogo, con sus subcategorías. */
+export async function arbolCategorias(): Promise<
+  Array<{ id: string; nombre: string; subcategorias: Array<{ id: string; nombre: string }> }>
+> {
+  const principales = await categoriasPrincipales();
+
+  if (modoDemo) {
+    return principales.map((c) => ({
+      id: String(c.id),
+      nombre: String(c.nombre),
+      subcategorias: (c.subcategorias ?? []).map((s) => ({
+        id: String(s.id),
+        nombre: String(s.nombre),
+      })),
+    }));
+  }
+
+  const conHijas = await Promise.all(
+    principales.map(async (c) => {
+      const id = String(c.id);
+      try {
+        const detalle = await api.verCategoria(id, { revalidar: 60 * 60 * 24 });
+        return {
+          id,
+          nombre: String(c.nombre),
+          subcategorias: (detalle.subcategorias ?? [])
+            .filter((s) => s?.nombre)
+            .map((s) => ({ id: String(s.id), nombre: String(s.nombre) })),
+        };
+      } catch {
+        return { id, nombre: String(c.nombre), subcategorias: [] };
+      }
+    }),
+  );
+
+  return conHijas;
 }

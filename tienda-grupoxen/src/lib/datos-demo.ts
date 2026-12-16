@@ -14,6 +14,7 @@ export const productosDemo: ProductoProveedor[] = [
     titulo:
       'Turret IP 4 Megapixel, lente 2.8 mm, 30 m IR + 30 m luz blanca, micrófono integrado, exterior IP67, WDR 120 dB, PoE',
     img_portada: '/placeholder.svg',
+    imagenes: ['/placeholder.svg', '/placeholder-2.svg'],
     total_existencia: 120,
     descripcion:
       '<p>Cámara turret con imagen a color las 24 horas, detección de personas y vehículos, y ranura microSD.</p>',
@@ -37,6 +38,7 @@ export const productosDemo: ProductoProveedor[] = [
     titulo:
       'Turret IP 4 Megapixel con estrobo y sirena de 110 dB, audio de 2 vías, alarmas I/O, IP67, PoE+',
     img_portada: '/placeholder.svg',
+    imagenes: ['/placeholder.svg', '/placeholder-2.svg'],
     total_existencia: 2,
     descripcion: '<p>Disuasión activa: luz estroboscópica y sirena al detectar intrusos.</p>',
     caracteristicas: ['Estrobo y sirena 110 dB', 'Audio de 2 vías', 'Alarmas I/O'],
@@ -50,6 +52,7 @@ export const productosDemo: ProductoProveedor[] = [
     marca: 'UBIQUITI',
     titulo: 'Punto de acceso UniFi Wi-Fi 5 doble banda, 1317 Mbps, PoE pasivo',
     img_portada: '/placeholder.svg',
+    imagenes: ['/placeholder.svg', '/placeholder-2.svg'],
     total_existencia: 45,
     descripcion: '<p>Punto de acceso para interiores, administrable desde el controlador UniFi.</p>',
     caracteristicas: ['Wi-Fi 5 doble banda', 'Hasta 1317 Mbps', 'PoE pasivo 24 V'],
@@ -63,6 +66,7 @@ export const productosDemo: ProductoProveedor[] = [
     marca: 'HIKVISION',
     titulo: 'NVR de 8 canales AcuSense, 1 bahía de disco duro, salida HDMI 4K',
     img_portada: '/placeholder.svg',
+    imagenes: ['/placeholder.svg', '/placeholder-2.svg'],
     total_existencia: 0,
     descripcion: '<p>Grabador de video en red para hasta 8 cámaras IP.</p>',
     caracteristicas: ['8 canales IP', 'Salida HDMI 4K', 'Reconocimiento facial'],
@@ -73,8 +77,27 @@ export const productosDemo: ProductoProveedor[] = [
 ];
 
 export const categoriasDemo: CategoriaProveedor[] = [
-  { id: '22', nombre: 'Videovigilancia' },
-  { id: '30', nombre: 'Redes y Telecomunicaciones' },
-  { id: '32', nombre: 'Control de Acceso' },
-  { id: '26', nombre: 'Energía' },
+  {
+    id: '22',
+    nombre: 'Videovigilancia',
+    subcategorias: [
+      { id: '1587', nombre: 'Cámaras IP y NVRs' },
+      { id: '1588', nombre: 'Cámaras analógicas y DVRs' },
+      { id: '1589', nombre: 'Almacenamiento' },
+    ],
+  },
+  {
+    id: '30',
+    nombre: 'Redes y Telecomunicaciones',
+    subcategorias: [
+      { id: '1601', nombre: 'Enlaces inalámbricos' },
+      { id: '1602', nombre: 'Switches' },
+    ],
+  },
+  {
+    id: '32',
+    nombre: 'Control de Acceso',
+    subcategorias: [{ id: '1610', nombre: 'Biométricos' }],
+  },
+  { id: '26', nombre: 'Energía', subcategorias: [{ id: '1620', nombre: 'Nobreaks' }] },
 ];

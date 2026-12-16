@@ -1,10 +1,10 @@
 import type { Metadata } from 'next';
-import Image from 'next/image';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 
 import { AgregarAlCarrito } from '@/components/agregar-al-carrito';
 import { Disponibilidad } from '@/components/disponibilidad';
+import { GaleriaProducto } from '@/components/galeria-producto';
 import { Precio } from '@/components/precio';
 import { envio, marca } from '@/config/tienda';
 import { formatearPrecio } from '@/lib/precios';
@@ -56,42 +56,7 @@ export default async function FichaProducto({
       </nav>
 
       <div className="grid gap-10 lg:grid-cols-2">
-        <div>
-          <div className="tarjeta relative aspect-square bg-white">
-            {producto.imagen ? (
-              <Image
-                src={producto.imagen}
-                alt={producto.titulo}
-                fill
-                sizes="(min-width: 1024px) 50vw, 100vw"
-                className="object-contain p-8"
-                priority
-                unoptimized
-              />
-            ) : (
-              <div className="flex h-full items-center justify-center text-sm text-slate-400">
-                Sin imagen
-              </div>
-            )}
-          </div>
-
-          {producto.imagenes.length > 1 && (
-            <div className="mt-4 grid grid-cols-5 gap-3">
-              {producto.imagenes.slice(1, 6).map((url) => (
-                <div key={url} className="tarjeta relative aspect-square bg-white">
-                  <Image
-                    src={url}
-                    alt={producto.titulo}
-                    fill
-                    sizes="20vw"
-                    className="object-contain p-2"
-                    unoptimized
-                  />
-                </div>
-              ))}
-            </div>
-          )}
-        </div>
+        <GaleriaProducto imagenes={producto.imagenes} titulo={producto.titulo} />
 
         <div>
           <p className="text-sm font-semibold uppercase tracking-wide text-marca-700">

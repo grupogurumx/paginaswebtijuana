@@ -83,6 +83,70 @@ export const portada = {
   ],
 } as const;
 
+/**
+ * Carrusel panorámico de la portada: hasta 5 slides.
+ *
+ * Cada slide toma su imagen del catálogo: se busca el producto por su ID o, si
+ * no se indica ninguno, el primero de la categoría o marca del slide. Así las
+ * fotos salen siempre del catálogo vigente y no hay que subir imágenes a mano.
+ * `imagen` permite forzar una foto propia (una ruta de /public o una URL).
+ */
+export type Slide = {
+  titulo: string;
+  texto?: string;
+  etiqueta?: string;
+  enlace: string;
+  textoEnlace?: string;
+  productoId?: string;
+  categoria?: string;
+  marca?: string;
+  imagen?: string;
+};
+
+export const slides: Slide[] = [
+  {
+    etiqueta: 'Videovigilancia',
+    titulo: 'Cámaras que ven a color toda la noche',
+    texto: 'ColorVu y AcuSense de HIKVISION, con existencia inmediata y envío a todo México.',
+    enlace: '/catalogo?marca=hikvision',
+    textoEnlace: 'Ver cámaras',
+    marca: 'hikvision',
+    categoria: '22',
+  },
+  {
+    etiqueta: 'Redes',
+    titulo: 'Enlaces y Wi-Fi para cualquier proyecto',
+    texto: 'Antenas, switches y puntos de acceso de las marcas que ya conoces.',
+    enlace: '/categoria/30',
+    textoEnlace: 'Ver redes',
+    categoria: '30',
+  },
+  {
+    etiqueta: 'Control de acceso',
+    titulo: 'Controla quién entra y a qué hora',
+    texto: 'Lectores biométricos, cerraduras y torniquetes listos para instalar.',
+    enlace: '/categoria/32',
+    textoEnlace: 'Ver control de acceso',
+    categoria: '32',
+  },
+  {
+    etiqueta: 'Energía',
+    titulo: 'Respaldo que mantiene todo encendido',
+    texto: 'Nobreaks, baterías y paneles solares para que tu instalación no se caiga.',
+    enlace: '/categoria/26',
+    textoEnlace: 'Ver energía',
+    categoria: '26',
+  },
+  {
+    etiqueta: 'Facturamos y enviamos',
+    titulo: 'Más de 40 mil productos en un solo lugar',
+    texto: 'Precios en pesos con IVA incluido y existencias actualizadas todo el día.',
+    enlace: '/catalogo',
+    textoEnlace: 'Ver catálogo completo',
+    categoria: '22',
+  },
+];
+
 /** Minutos que se cachean las respuestas del catálogo. */
 export const cache = {
   catalogo: Number(process.env.CACHE_CATALOGO_MIN ?? 30),
