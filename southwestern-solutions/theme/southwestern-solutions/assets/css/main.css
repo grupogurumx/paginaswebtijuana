@@ -588,3 +588,18 @@ body { overflow-x: clip; }
 .schedule tr.is-soldout td:not(:nth-last-child(-n+2)) { opacity: .55; }
 .schedule td:nth-child(2), .schedule td:nth-child(3) { white-space: nowrap; }
 .schedule td .btn { white-space: nowrap; padding: 12px 20px; }
+
+/* Sold out + WooCommerce Waitlist */
+.soldout-note { display: flex; gap: 14px; align-items: flex-start; padding: 18px 20px; margin: 4px 0 22px; border-radius: 14px; border: 1px solid rgba(210,85,45,.45); background: linear-gradient(120deg, rgba(210,85,45,.14), rgba(13,18,24,.9)); scroll-margin-top: 120px; }
+.soldout-note p { margin: 0; color: var(--text); }
+.woocommerce div.product p.stock.out-of-stock { display: inline-block; color: #ff9a76 !important; font: 700 .78rem/1 var(--font-body); letter-spacing: .14em; text-transform: uppercase; border: 1px solid rgba(210,85,45,.5); border-radius: 999px; padding: 9px 14px; background: rgba(210,85,45,.12); }
+.woocommerce div.product.outofstock p.price::after { content: "per seat · this session is sold out"; }
+.wcwl_elements, .wcwl_frontend_wrap { margin: 18px 0 8px; padding: 22px; border: 1px solid rgba(224,164,58,.35); border-radius: 16px; background: var(--ink-2); }
+.wcwl_intro, .wcwl_intro p { color: var(--text); margin: 0 0 12px; }
+.wcwl_elements input[type="email"], .wcwl_frontend_wrap input[type="email"] { width: 100%; padding: 14px 16px; background: var(--ink); border: 1px solid var(--line); border-radius: 12px; color: var(--white); font: inherit; margin: 6px 0 12px; }
+.wcwl_elements input[type="email"]:focus { outline: 0; border-color: var(--amber); box-shadow: 0 0 0 4px rgba(224,164,58,.15); }
+.wcwl_elements label, .woocommerce_waitlist_label { color: var(--muted); font-size: .8rem; letter-spacing: .1em; text-transform: uppercase; }
+.wcwl_elements .wcwl_checkbox label { text-transform: none; letter-spacing: 0; font-size: .9rem; }
+.wcwl_control a.button, .wcwl_control button, a.woocommerce_waitlist, .woocommerce_waitlist.button { background: var(--amber) !important; color: var(--ink) !important; border: 0 !important; border-radius: 999px !important; padding: 15px 28px !important; font: 700 .82rem/1 var(--font-body) !important; letter-spacing: .14em; text-transform: uppercase; box-shadow: 0 14px 40px -14px rgba(224,164,58,.7); display: inline-block; }
+.wcwl_notice { background: rgba(70,180,110,.15); border: 1px solid rgba(70,180,110,.4); border-radius: 12px; padding: 14px 16px; color: var(--text); }
+.wcwl_notice.wcwl_error_highlight, .wcwl_error_highlight { border-color: rgba(210,85,45,.6) !important; }

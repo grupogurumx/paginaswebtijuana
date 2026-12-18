@@ -78,6 +78,16 @@ function sws_session_ended( $product_id ) {
 	return $last && $last < $today;
 }
 
+/**
+ * A course session is "sold out" when the product is marked Out of stock in WooCommerce
+ * (Products → Edit → Inventory → Stock status) and the session has not ended yet.
+ * Out-of-stock products are what the WooCommerce Waitlist plugin attaches its form to.
+ */
+function sws_session_sold_out( $product ) {
+	$product = is_numeric( $product ) ? wc_get_product( $product ) : $product;
+	return $product && ! $product->is_in_stock() && ! sws_session_ended( $product->get_id() );
+}
+
 /** Past sessions cannot be purchased; the page stays live for SEO and shows a notice instead. */
 add_filter(
 	'woocommerce_is_purchasable',
@@ -98,6 +108,7 @@ add_action(
 		$id   = $product->get_id();
 		$rows = array(
 			array( 'clock', 'Dates', sws_course_meta( $id, 'dates' ) ),
+			array( 'users', 'Status', sws_session_ended( $id ) ? 'Registration closed' : ( sws_session_sold_out( $product ) ? 'Sold Out — waitlist open' : 'Registration open' ) ),
 			array( 'pin', 'Location', trim( sws_course_meta( $id, 'location' ) . ( sws_course_meta( $id, 'address' ) ? ' — ' . sws_course_meta( $id, 'address' ) : '' ) ) ),
 			array( 'book', 'Length', sws_course_meta( $id, 'hours' ) ),
 			array( 'badge', 'Certification', 'POST certified · Plan IV reimbursable' ),
@@ -111,6 +122,9 @@ add_action(
 			printf( '<li><span class="icon">%s</span><div><small>%s</small>%s</div></li>', sws_icon( $r[0] ), esc_html( $r[1] ), esc_html( $r[2] ) ); // phpcs:ignore
 		}
 		echo '</ul>';
+		if ( sws_session_sold_out( $product ) ) {
+			echo '<div class="soldout-note" id="waitlist"><span class="status status--soldout">Sold Out</span><p><strong>This session is full.</strong> Join the waitlist below and we will email you right away if a seat opens.</p></div>';
+		}
 		if ( sws_session_ended( $id ) ) {
 			printf(
 				'<div class="notice notice--err" role="status"><strong>Registration closed.</strong> This session has ended or its dates are not yet confirmed. <a href="%s">See upcoming dates</a> or <a href="%s">contact us</a> to reserve a seat in the next class.</div>',
@@ -126,7 +140,7 @@ add_action(
 add_filter(
 	'woocommerce_structured_data_product_offer',
 	function ( $offer, $product ) {
-		if ( sws_session_ended( $product->get_id() ) ) {
+		if ( sws_session_ended( $product->get_id() ) || sws_session_sold_out( $product ) ) {
 			$offer['availability'] = 'https://schema.org/SoldOut';
 		}
 		return $offer;
@@ -143,6 +157,9 @@ add_filter( 'woocommerce_product_single_add_to_cart_text', function () { return 
 add_filter(
 	'woocommerce_product_add_to_cart_text',
 	function ( $text, $product ) {
+		if ( sws_session_sold_out( $product ) ) {
+			return 'Join Waitlist';
+		}
 		return $product->is_purchasable() && $product->is_in_stock() ? 'Register' : 'View Course';
 	},
 	10,
@@ -203,6 +220,8 @@ add_action(
 		}
 		if ( sws_session_ended( $product->get_id() ) ) {
 			echo '<p class="loop-closed">Registration closed</p>';
+		} elseif ( sws_session_sold_out( $product ) ) {
+			echo '<p class="loop-closed">Sold Out · Waitlist open</p>';
 		}
 	},
 	6
@@ -233,4 +252,84 @@ add_action(
 		echo '<div class="notice notice--ok"><strong>Seat request received.</strong> Our team will email confirmation, the equipment list and POST Plan IV paperwork within one business day.</div>';
 	},
 	5
+);
+
+
+/** Stock text: "Out of stock" → "Sold Out" for course sessions. */
+add_filter(
+	'woocommerce_get_availability_text',
+	function ( $text, $product ) {
+		return ( $product && ! $product->is_in_stock() && sws_course_meta( $product->get_id(), 'dates' ) ) ? 'Sold Out' : $text;
+	},
+	10,
+	2
+);
+
+/* ---------------------------------------------------------------------------
+ * [sws_schedule] — live training schedule built from the course products, so a
+ * session marked Out of stock shows "Sold Out" + "Join Waitlist" automatically
+ * and past sessions drop off the list.
+ * ------------------------------------------------------------------------ */
+function sws_schedule_rows() {
+	if ( ! function_exists( 'wc_get_products' ) ) {
+		return array();
+	}
+	$rows = array();
+	foreach ( wc_get_products( array( 'limit' => -1, 'status' => 'publish' ) ) as $p ) {
+		$id = $p->get_id();
+		if ( ! sws_course_meta( $id, 'dates' ) || sws_session_ended( $id ) ) {
+			continue;
+		}
+		$rows[] = array(
+			'end'     => sws_course_meta( $id, 'end_date' ),
+			'name'    => preg_replace( '/\s+San\s+\w+.*$/i', '', $p->get_name() ),
+			'dates'   => sws_course_meta( $id, 'dates' ),
+			'loc'     => preg_replace( '/,\s*CA$/', '', sws_course_meta( $id, 'location' ) ),
+			'hours'   => (int) sws_course_meta( $id, 'hours' ),
+			'price'   => wp_strip_all_tags( wc_price( $p->get_price() ) ),
+			'soldout' => sws_session_sold_out( $p ),
+			'url'     => get_permalink( $id ),
+		);
+	}
+	usort( $rows, function ( $a, $b ) { return strcmp( $a['end'], $b['end'] ); } );
+	return $rows;
+}
+
+function sws_sc_schedule() {
+	$rows = sws_schedule_rows();
+	$out  = '<div class="table-scroll"><table class="schedule"><thead><tr><th>Course</th><th>Dates</th><th>Location</th><th>Hours</th><th>Tuition</th><th>Status</th><th></th></tr></thead><tbody>';
+	foreach ( $rows as $r ) {
+		$out .= sprintf(
+			'<tr%1$s><td>%2$s</td><td>%3$s</td><td>%4$s</td><td>%5$s</td><td>%6$s</td><td>%7$s</td><td>%8$s</td></tr>',
+			$r['soldout'] ? ' class="is-soldout"' : '',
+			esc_html( $r['name'] ),
+			esc_html( $r['dates'] ),
+			esc_html( $r['loc'] ),
+			$r['hours'] ? (int) $r['hours'] : '—',
+			esc_html( $r['price'] ),
+			$r['soldout'] ? '<span class="status status--soldout">Sold Out</span>' : '<span class="status status--open">Registration Open</span>',
+			$r['soldout']
+				? '<a class="btn btn--ghost" href="' . esc_url( $r['url'] . '#waitlist' ) . '">Join Waitlist</a>'
+				: '<a class="btn" href="' . esc_url( $r['url'] ) . '">Register</a>'
+		);
+	}
+	if ( ! $rows ) {
+		$out .= '<tr><td colspan="6">New dates coming soon.</td><td><a class="btn btn--ghost" href="' . esc_url( home_url( '/contact/' ) ) . '">Notify Me</a></td></tr>';
+	}
+	return $out . '</tbody></table></div>';
+}
+add_shortcode( 'sws_schedule', 'sws_sc_schedule' );
+
+/** The Training Schedule page keeps static HTML from the import; swap its table for the live one. */
+add_filter(
+	'the_content',
+	function ( $content ) {
+		if ( ! is_page( 'training-schedule' ) || false !== strpos( $content, 'sws-live-schedule' ) ) {
+			return $content;
+		}
+		$live = '<div class="sws-live-schedule">' . sws_sc_schedule() . '</div>';
+		$new  = preg_replace( '#<div class="table-scroll"><table class="schedule">.*?</table></div>#s', $live, $content, 1, $count );
+		return $count ? $new : $content;
+	},
+	20
 );

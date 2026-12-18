@@ -293,12 +293,7 @@ page(slug="ab-48-compliance", title="AB 48 Compliance Training", menu_order=5, c
 
 # 7. SCHEDULE -----------------------------------------------------------------------
 sched = "\n\n".join([
-    HTML("""[sws_section eyebrow="Upcoming Sessions" title="Training Schedule" lead="Sessions fill quickly. Contact us to reserve seats or to be notified when new dates are published."]<div class="table-scroll"><table class="schedule">
-<thead><tr><th>Course</th><th>Dates</th><th>Location</th><th>Hours</th><th>Tuition</th><th>Status</th><th></th></tr></thead><tbody>
-<tr class="is-soldout"><td>Chemical Agent Instructor Course</td><td>December 14 – 18, 2026</td><td>San Diego</td><td>40</td><td>$1,881</td><td><span class="status status--soldout">Sold Out</span></td><td><a class="btn btn--ghost" href="/contact/?course=Chemical">Join Waitlist</a></td></tr>
-<tr><td>Less Lethal Instructor Course</td><td>December 9 – 11, 2026</td><td>San Diego</td><td>30</td><td>$1,200</td><td><span class="status status--open">Registration Open</span></td><td><a class="btn" href="/product/less-lethal-instructor-course/">Register</a></td></tr>
-<tr><td>Chemical Agent Instructor Course</td><td>February 8 – 12, 2027</td><td>San Diego</td><td>40</td><td>$1,881</td><td><span class="status status--open">Registration Open</span></td><td><a class="btn" href="/product/chemical-agent-instructor-course/">Register</a></td></tr>
-</tbody></table></div>
+    HTML("""[sws_section eyebrow="Upcoming Sessions" title="Training Schedule" lead="Sessions fill quickly. Contact us to reserve seats or to be notified when new dates are published."][sws_schedule]
 <p class="disclaimer" style="margin-top:20px">Dates and locations are subject to change. Verify current sessions in the POST course catalog or with our team before booking travel.</p>[/sws_section]"""),
     HTML('[sws_section class="section--steel" eyebrow="Can’t Make These Dates?" title="Bring the Course to Your Agency"][sws_split img="hero-2" alt="Police instructor teaching a law enforcement class" reverse="1"]<h3>Host a Course</h3><p>Have a classroom and a suitable outdoor training area? Host a session and train more of your own officers locally while opening remaining seats to neighboring agencies.</p><div class="btn-row"><a class="btn" href="/host-a-course/">Learn About Hosting <span class="arrow">→</span></a></div>[/sws_split][/sws_section]'),
 ])
